@@ -1,0 +1,168 @@
+{
+  "model": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "gpu": "NVIDIA H100 PCIe",
+  "arms": {
+    "stock_nothink_K2": {
+      "gpqa": {
+        "n": 198,
+        "correct": 69,
+        "acc": 0.3485,
+        "mean_bs1_ms": 4163.3,
+        "mean_think_tokens": 0.0,
+        "mean_ans_tokens": 495.3,
+        "self_halt_rate": 1.0,
+        "rep_loop_rate": 0.2576,
+        "elapsed_sec": 826.3
+      },
+      "math500": {
+        "n": 500,
+        "correct": 107,
+        "acc": 0.214,
+        "mean_bs1_ms": 571.3,
+        "mean_think_tokens": 0.0,
+        "mean_ans_tokens": 16.7,
+        "self_halt_rate": 1.0,
+        "rep_loop_rate": 0.01,
+        "elapsed_sec": 287.9
+      },
+      "mbpp": {
+        "n": 257,
+        "correct": 187,
+        "acc": 0.7276,
+        "mean_bs1_ms": 1200.0,
+        "mean_think_tokens": 0.0,
+        "mean_ans_tokens": 64.3,
+        "self_halt_rate": 1.0,
+        "rep_loop_rate": 0.07,
+        "elapsed_sec": 310.0
+      },
+      "humaneval": {
+        "n": 164,
+        "correct": 134,
+        "acc": 0.8171,
+        "mean_bs1_ms": 1767.3,
+        "mean_think_tokens": 0.0,
+        "mean_ans_tokens": 203.4,
+        "self_halt_rate": 1.0,
+        "rep_loop_rate": 0.3598,
+        "elapsed_sec": 291.3
+      },
+      "lcb_v6": {
+        "n": 175,
+        "correct": 45,
+        "acc": 0.2571,
+        "mean_bs1_ms": 7662.8,
+        "mean_think_tokens": 0.0,
+        "mean_ans_tokens": 514.0,
+        "self_halt_rate": 1.0,
+        "rep_loop_rate": 0.1886,
+        "elapsed_sec": 1460.3
+      },
+      "ifeval": {
+        "prompt_strict_acc": 0.7449,
+        "inst_strict_acc": 0.8106,
+        "prompt_correct": 403,
+        "n": 541,
+        "acc": 0.7449,
+        "mean_bs1_ms": 3465.9,
+        "mean_think_tokens": 0.0,
+        "mean_ans_tokens": 243.3,
+        "self_halt_rate": 1.0,
+        "rep_loop_rate": 0.1922,
+        "elapsed_sec": 1876.6
+      },
+      "hmmt": {
+        "n": 30,
+        "correct": 0,
+        "acc": 0.0,
+        "mean_bs1_ms": 2224.2,
+        "mean_think_tokens": 0.0,
+        "mean_ans_tokens": 42.0,
+        "self_halt_rate": 1.0,
+        "rep_loop_rate": 0.0333,
+        "elapsed_sec": 68.2
+      }
+    },
+    "stock_forced_B256_K2": {
+      "gpqa": {
+        "n": 198,
+        "correct": 76,
+        "acc": 0.3838,
+        "mean_bs1_ms": 1615.1,
+        "mean_think_tokens": 256.0,
+        "mean_ans_tokens": 13.3,
+        "self_halt_rate": 0.0,
+        "rep_loop_rate": 0.3081,
+        "elapsed_sec": 321.2
+      },
+      "math500": {
+        "n": 500,
+        "correct": 234,
+        "acc": 0.468,
+        "mean_bs1_ms": 1782.5,
+        "mean_think_tokens": 243.4,
+        "mean_ans_tokens": 22.0,
+        "self_halt_rate": 0.168,
+        "rep_loop_rate": 0.504,
+        "elapsed_sec": 892.8
+      },
+      "mbpp": {
+        "n": 257,
+        "correct": 170,
+        "acc": 0.6615,
+        "mean_bs1_ms": 2760.5,
+        "mean_think_tokens": 255.8,
+        "mean_ans_tokens": 106.6,
+        "self_halt_rate": 0.0039,
+        "rep_loop_rate": 0.3891,
+        "elapsed_sec": 710.7
+      },
+      "humaneval": {
+        "n": 164,
+        "correct": 99,
+        "acc": 0.6037,
+        "mean_bs1_ms": 3293.2,
+        "mean_think_tokens": 255.1,
+        "mean_ans_tokens": 286.5,
+        "self_halt_rate": 0.0122,
+        "rep_loop_rate": 0.622,
+        "elapsed_sec": 541.4
+      },
+      "lcb_v6": {
+        "n": 175,
+        "correct": 38,
+        "acc": 0.2171,
+        "mean_bs1_ms": 10292.5,
+        "mean_think_tokens": 254.8,
+        "mean_ans_tokens": 591.8,
+        "self_halt_rate": 0.0114,
+        "rep_loop_rate": 0.3771,
+        "elapsed_sec": 1902.1
+      },
+      "ifeval": {
+        "prompt_strict_acc": 0.573,
+        "inst_strict_acc": 0.6715,
+        "prompt_correct": 310,
+        "n": 541,
+        "acc": 0.573,
+        "mean_bs1_ms": 5002.8,
+        "mean_think_tokens": 255.6,
+        "mean_ans_tokens": 479.9,
+        "self_halt_rate": 0.0074,
+        "rep_loop_rate": 0.4159,
+        "elapsed_sec": 2708.0
+      },
+      "hmmt": {
+        "n": 30,
+        "correct": 0,
+        "acc": 0.0,
+        "mean_bs1_ms": 4407.2,
+        "mean_think_tokens": 256.0,
+        "mean_ans_tokens": 42.8,
+        "self_halt_rate": 0.0,
+        "rep_loop_rate": 0.3667,
+        "elapsed_sec": 133.3
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "provenance_sha256": "07ab4d60ce8516d1e4ba87095083163e33344263987f8926e3d3fd8fcafddfdd",
+  "our_label": "Marlin-4B (2.6 GB)",
+  "title": "Marlin-4B (2.6 GB, trained on Qwen3.5-4B) vs. Gemma 3 12B & Qwen3.5-9B",
+  "ylabel": "Score (higher is better)",
+  "max_benchmarks": 8,
+  "selected_baselines": [
+    "Qwen3.5-9B (Stock)",
+    "Gemma 3 12B"
+  ],
+  "baseline_selection_rule": "stronger_baseline_first_then_scale_invariant_relative_advantage",
+  "dpi": 220,
+  "files": {
+    "benchmarks_light.png": "50a247b5d3a8a4b6f5f002135e3c3264d9c3f49e345020184ec9f5a9749ed64b",
+    "benchmarks_dark.png": "661480e96fd7a02779cd9625f41479473dba45b1c51e8282b26bea4c839534e8"
+  },
+  "benchmarks": [
+    {
+      "name": "GPQA Diamond",
+      "our_score": 54.0,
+      "higher_is_better": true,
+      "baselines": {
+        "Qwen3.5-9B (Stock)": 49.5,
+        "Gemma 3 12B": 35.4
+      }
+    },
+    {
+      "name": "MATH-500",
+      "our_score": 71.8,
+      "higher_is_better": true,
+      "baselines": {
+        "Qwen3.5-9B (Stock)": 78.4,
+        "Gemma 3 12B": 77.4
+      }
+    },
+    {
+      "name": "HumanEval",
+      "our_score": 86.6,
+      "higher_is_better": true,
+      "baselines": {
+        "Qwen3.5-9B (Stock)": 88.4,
+        "Gemma 3 12B": 84.2
+      }
+    },
+    {
+      "name": "MBPP",
+      "our_score": 77.8,
+      "higher_is_better": true,
+      "baselines": {
+        "Qwen3.5-9B (Stock)": 82.1,
+        "Gemma 3 12B": 80.9
+      }
+    },
+    {
+      "name": "IFEval",
+      "our_score": 78.4,
+      "higher_is_better": true,
+      "baselines": {
+        "Qwen3.5-9B (Stock)": 81.9,
+        "Gemma 3 12B": 80.6
+      }
+    },
+    {
+      "name": "LiveCodeBench v6",
+      "our_score": 27.4,
+      "higher_is_better": true,
+      "baselines": {
+        "Qwen3.5-9B (Stock)": 32.6,
+        "Gemma 3 12B": 25.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "tag": "qwen35_4b",
+  "gpu": "NVIDIA H200 NVL",
+  "max_tokens": 4096,
+  "arms": {
+    "nothink_freeform_4096": {
+      "n": 198,
+      "correct": 111,
+      "acc": 0.5606,
+      "extract_rate": 0.7222,
+      "truncation_rate": 0.3788,
+      "mean_ans_tokens": 2528.7,
+      "p90_ans_tokens": 4096,
+      "max_ans_tokens": 4096,
+      "elapsed_sec": 115.1
+    },
+    "nothink_concise_4096": {
+      "n": 198,
+      "correct": 85,
+      "acc": 0.4293,
+      "extract_rate": 1.0,
+      "truncation_rate": 0.0,
+      "mean_ans_tokens": 6.0,
+      "p90_ans_tokens": 6,
+      "max_ans_tokens": 6,
+      "elapsed_sec": 1.5
+    },
+    "forced_B256_ans4096": {
+      "n": 198,
+      "correct": 82,
+      "acc": 0.4141,
+      "extract_rate": 0.5657,
+      "truncation_rate": 0.6263,
+      "mean_ans_tokens": 2947.3,
+      "p90_ans_tokens": 4096,
+      "max_ans_tokens": 4096,
+      "mean_think_tokens": 256.0,
+      "elapsed_sec": 151.5
+    }
+  }
+}

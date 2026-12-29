@@ -1,0 +1,9 @@
+{
+  "provenance_sha256": "07ab4d60ce8516d1e4ba87095083163e33344263987f8926e3d3fd8fcafddfdd",
+  "stem": "dory_linear_gains",
+  "dpi": 220,
+  "files": {
+    "dory_linear_gains_light.png": "8ff0051ee0436771dde8bd3ca8951775316c940993e704fdfe3d3e4f23c09e55",
+    "dory_linear_gains_dark.png": "815a4c0c5924c7e3958ea08192b065a3d6b37204ed5d2ecf237c9195e5362aa8"
+  }
+}

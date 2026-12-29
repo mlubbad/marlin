@@ -1,0 +1,82 @@
+{
+  "model": "/workspace/marlin_122b/hf_release/Qwen3.5-4B-Marlin-122B",
+  "gpu": "NVIDIA H100 PCIe",
+  "arms": {
+    "B512_earlystop_k8": {
+      "gpqa": {
+        "n": 198,
+        "correct": 108,
+        "acc": 0.5455,
+        "mean_bs1_ms": 1302.5,
+        "mean_think_tokens": 459.6,
+        "mean_ans_tokens": 5.0,
+        "self_halt_rate": 0.2727,
+        "early_stop_rate": 0.0505,
+        "rep_loop_rate": 0.9343,
+        "elapsed_sec": 259.5
+      },
+      "math500": {
+        "n": 500,
+        "correct": 349,
+        "acc": 0.698,
+        "mean_bs1_ms": 1271.3,
+        "mean_think_tokens": 310.7,
+        "mean_ans_tokens": 8.6,
+        "self_halt_rate": 0.728,
+        "early_stop_rate": 0.088,
+        "rep_loop_rate": 0.812,
+        "elapsed_sec": 637.5
+      },
+      "mbpp": {
+        "n": 257,
+        "correct": 199,
+        "acc": 0.7743,
+        "mean_bs1_ms": 1282.9,
+        "mean_think_tokens": 158.4,
+        "mean_ans_tokens": 55.9,
+        "self_halt_rate": 0.8911,
+        "early_stop_rate": 0.035,
+        "rep_loop_rate": 0.2957,
+        "elapsed_sec": 331.5
+      },
+      "humaneval": {
+        "n": 164,
+        "correct": 141,
+        "acc": 0.8598,
+        "mean_bs1_ms": 1331.6,
+        "mean_think_tokens": 174.1,
+        "mean_ans_tokens": 84.2,
+        "self_halt_rate": 0.8963,
+        "early_stop_rate": 0.061,
+        "rep_loop_rate": 0.4817,
+        "elapsed_sec": 219.9
+      },
+      "ifeval": {
+        "prompt_strict_acc": 0.7874,
+        "inst_strict_acc": 0.8525,
+        "prompt_correct": 426,
+        "n": 541,
+        "acc": 0.7874,
+        "mean_bs1_ms": 2367.0,
+        "mean_think_tokens": 140.6,
+        "mean_ans_tokens": 211.4,
+        "self_halt_rate": 0.8946,
+        "early_stop_rate": 0.0111,
+        "rep_loop_rate": 0.3734,
+        "elapsed_sec": 1282.1
+      },
+      "lcb_v6": {
+        "n": 175,
+        "correct": 49,
+        "acc": 0.28,
+        "mean_bs1_ms": 6743.8,
+        "mean_think_tokens": 377.8,
+        "mean_ans_tokens": 539.6,
+        "self_halt_rate": 0.48,
+        "early_stop_rate": 0.12,
+        "rep_loop_rate": 0.8114,
+        "elapsed_sec": 1302.8
+      }
+    }
+  }
+}

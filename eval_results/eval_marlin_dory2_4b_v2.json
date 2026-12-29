@@ -1,0 +1,201 @@
+{
+  "model": "/workspace/marlin_dory2_v2/hf_release/NVIDIA-Dory2.0-4B-Marlin-v2",
+  "arms": {
+    "marlin_k8_B512_K2": {
+      "gpqa": {
+        "n": 198,
+        "correct": 75,
+        "acc": 0.3788,
+        "mean_bs1_ms": 1637.3,
+        "mean_think_tokens": 511.7,
+        "mean_ans_tokens": 5.0,
+        "self_halt_rate": 0.0051,
+        "rep_loop_rate": 0.2374,
+        "elapsed_sec": 326.0
+      },
+      "math500": {
+        "n": 500,
+        "correct": 350,
+        "acc": 0.7,
+        "mean_bs1_ms": 1702.8,
+        "mean_think_tokens": 423.3,
+        "mean_ans_tokens": 8.6,
+        "self_halt_rate": 0.424,
+        "rep_loop_rate": 0.446,
+        "elapsed_sec": 853.1
+      },
+      "mbpp": {
+        "n": 257,
+        "correct": 189,
+        "acc": 0.7354,
+        "mean_bs1_ms": 1583.2,
+        "mean_think_tokens": 58.3,
+        "mean_ans_tokens": 51.9,
+        "self_halt_rate": 0.8482,
+        "rep_loop_rate": 0.0895,
+        "elapsed_sec": 414.6
+      },
+      "humaneval": {
+        "n": 164,
+        "correct": 145,
+        "acc": 0.8841,
+        "mean_bs1_ms": 2517.0,
+        "mean_think_tokens": 295.0,
+        "mean_ans_tokens": 193.3,
+        "self_halt_rate": 0.2317,
+        "rep_loop_rate": 0.4512,
+        "elapsed_sec": 417.3
+      },
+      "hmmt": {
+        "n": 30,
+        "correct": 3,
+        "acc": 0.1,
+        "mean_bs1_ms": 4985.7,
+        "mean_think_tokens": 768.0,
+        "mean_ans_tokens": 9.4,
+        "self_halt_rate": 0.0,
+        "rep_loop_rate": 0.2333,
+        "elapsed_sec": 151.1
+      },
+      "lcb_v6": {
+        "n": 175,
+        "correct": 45,
+        "acc": 0.2571,
+        "mean_bs1_ms": 8378.7,
+        "mean_think_tokens": 394.5,
+        "mean_ans_tokens": 427.5,
+        "self_halt_rate": 0.24,
+        "rep_loop_rate": 0.2457,
+        "elapsed_sec": 1531.1
+      },
+      "ifeval": {
+        "prompt_strict_acc": 0.7116,
+        "inst_strict_acc": 0.7878,
+        "prompt_correct": 385,
+        "n": 541,
+        "acc": 0.7116,
+        "mean_bs1_ms": 2542.1,
+        "mean_think_tokens": 5.7,
+        "mean_ans_tokens": 279.8,
+        "self_halt_rate": 0.9778,
+        "rep_loop_rate": 0.2052,
+        "elapsed_sec": 1376.9
+      },
+      "mmlu_redux": {
+        "n": 1000,
+        "correct": 782,
+        "acc": 0.782,
+        "mean_bs1_ms": 811.2,
+        "mean_think_tokens": 254.0,
+        "mean_ans_tokens": 5.0,
+        "self_halt_rate": 0.024,
+        "rep_loop_rate": 0.162,
+        "elapsed_sec": 860.0
+      },
+      "mmlu_pro": {
+        "n": 1000,
+        "correct": 603,
+        "acc": 0.603,
+        "mean_bs1_ms": 1214.8,
+        "mean_think_tokens": 375.4,
+        "mean_ans_tokens": 5.0,
+        "self_halt_rate": 0.081,
+        "rep_loop_rate": 0.253,
+        "elapsed_sec": 1217.0
+      },
+      "gsm8k": {
+        "n": 1319,
+        "correct": 1150,
+        "acc": 0.8719,
+        "mean_bs1_ms": 671.9,
+        "mean_think_tokens": 231.0,
+        "mean_ans_tokens": 4.3,
+        "self_halt_rate": 0.3017,
+        "rep_loop_rate": 0.3184,
+        "elapsed_sec": 887.9
+      },
+      "cruxeval": {
+        "n": 200,
+        "correct": 71,
+        "acc": 0.355,
+        "mean_bs1_ms": 722.8,
+        "mean_think_tokens": 181.1,
+        "mean_ans_tokens": 8.0,
+        "self_halt_rate": 0.305,
+        "rep_loop_rate": 0.305,
+        "elapsed_sec": 146.1
+      }
+    },
+    "marlin_k1_discrete_B512_K2": {
+      "gpqa": {
+        "n": 198,
+        "correct": 78,
+        "acc": 0.3939,
+        "mean_bs1_ms": 1609.2,
+        "mean_think_tokens": 511.7,
+        "mean_ans_tokens": 5.0,
+        "self_halt_rate": 0.0051,
+        "rep_loop_rate": 0.197,
+        "elapsed_sec": 320.6
+      },
+      "math500": {
+        "n": 500,
+        "correct": 341,
+        "acc": 0.682,
+        "mean_bs1_ms": 1651.9,
+        "mean_think_tokens": 425.1,
+        "mean_ans_tokens": 8.6,
+        "self_halt_rate": 0.42,
+        "rep_loop_rate": 0.442,
+        "elapsed_sec": 827.9
+      },
+      "mbpp": {
+        "n": 257,
+        "correct": 190,
+        "acc": 0.7393,
+        "mean_bs1_ms": 1645.0,
+        "mean_think_tokens": 58.3,
+        "mean_ans_tokens": 52.8,
+        "self_halt_rate": 0.8482,
+        "rep_loop_rate": 0.1206,
+        "elapsed_sec": 427.7
+      },
+      "humaneval": {
+        "n": 164,
+        "correct": 145,
+        "acc": 0.8841,
+        "mean_bs1_ms": 2512.4,
+        "mean_think_tokens": 295.0,
+        "mean_ans_tokens": 197.1,
+        "self_halt_rate": 0.2317,
+        "rep_loop_rate": 0.5061,
+        "elapsed_sec": 413.5
+      },
+      "lcb_v6": {
+        "n": 175,
+        "correct": 44,
+        "acc": 0.2514,
+        "mean_bs1_ms": 7164.8,
+        "mean_think_tokens": 388.0,
+        "mean_ans_tokens": 437.1,
+        "self_halt_rate": 0.2629,
+        "rep_loop_rate": 0.2686,
+        "elapsed_sec": 1328.0
+      },
+      "ifeval": {
+        "prompt_strict_acc": 0.7079,
+        "inst_strict_acc": 0.7854,
+        "prompt_correct": 383,
+        "n": 541,
+        "acc": 0.7079,
+        "mean_bs1_ms": 2563.2,
+        "mean_think_tokens": 5.7,
+        "mean_ans_tokens": 280.4,
+        "self_halt_rate": 0.9778,
+        "rep_loop_rate": 0.2052,
+        "elapsed_sec": 1388.2
+      }
+    }
+  },
+  "gpu": "NVIDIA H200 NVL"
+}

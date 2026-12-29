@@ -1,0 +1,9 @@
+{
+  "provenance_sha256": "07ab4d60ce8516d1e4ba87095083163e33344263987f8926e3d3fd8fcafddfdd",
+  "stem": "marlin_4b_pareto_speed",
+  "dpi": 240,
+  "files": {
+    "marlin_4b_pareto_speed_light.png": "19daa277be144386ac7dd2f47c9ed410dc861e587ea0c97a44b2610df1a29165",
+    "marlin_4b_pareto_speed_dark.png": "75eca8645d204993830affd297194e3d5f84edc2c7fcd8a2b5a5159d7cc3adef"
+  }
+}

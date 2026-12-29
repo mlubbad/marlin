@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 176" width="1120" height="176" role="img" aria-label="Simeron Marlin">
+  <defs>
+    <radialGradient id="g-bg" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#0B1528"/>
+      <stop offset="65%" stop-color="#060B16"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </radialGradient>
+    <radialGradient id="g-glow" cx="46%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#4D6EF5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#4D6EF5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g-mark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4D6EF5"/>
+      <stop offset="55%" stop-color="#6B8BFF"/>
+      <stop offset="100%" stop-color="#93B4FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1120" height="176" rx="14" fill="url(#g-bg)"/>
+  <rect x="0" y="0" width="1120" height="176" rx="14" fill="url(#g-glow)"/>
+  <g transform="translate(419.6, 70.3) scale(1.720)">
+    <path fill="url(#g-mark)" d="M23.272,3.3c.566.558,1.118,1.126,1.654,1.706l-.019.07-3.641,3.712c-.044.045-.098.042-.15.008l-1.663-1.664c-2.403-2.391-6.329-2.172-8.562.301l-3.362,3.39,3.619,3.654c2.342,2.221,5.584,2.319,8.087.278,3.786-3.774,7.536-7.569,11.251-11.385,4.424-4.424,11.672-4.54,16.148-.065,2.425,2.454,4.854,4.895,7.288,7.325l.059.152v.064s-.06.154-.06.154l-7.22,7.274c-5.237,5.237-10.776,3.068-11.472,2.846-2.656-.745-4.659-2.658-6.371-4.502l.019-.07,3.635-3.693c.044-.045.098-.042.15-.008l1.521,1.534c2.423,2.478,6.588,2.423,8.92-.128l3.396-3.436-3.813-3.799c-2.232-2.104-6.029-2.117-8.227.039l-11.105,11.23c-4.45,4.45-11.561,4.478-16.123-.084L.046,10.963c-.056-.094-.062-.152-.012-.25L7.262,3.421c4.369-4.369,11.768-4.362,16.011-.12Z"/>
+  </g>
+  <text x="538.4" y="106.0" fill="#F8FAFC" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="54" font-weight="650" letter-spacing="-1.1">Marlin</text>
+  <rect x="0.75" y="0.75" width="1118.5" height="174.5" rx="13.25" fill="none" stroke="rgba(148,163,184,0.18)" stroke-width="1.2"/>
+</svg>

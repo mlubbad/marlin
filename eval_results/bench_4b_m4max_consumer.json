@@ -1,0 +1,61 @@
+{
+  "device": "Apple M4 Max (48 GB unified RAM, llama.cpp 1.2.0 Metal build 13368)",
+  "llama_bench": {
+    "Q4_K_M": {
+      "size_gb": 2.74,
+      "size_gib": 2.55,
+      "pp256_tok_s": 1197.3,
+      "tg256_tok_s": 114.9,
+      "tg256_std": 4.9
+    },
+    "IQ3_M": {
+      "size_gb": 2.2,
+      "size_gib": 2.05,
+      "pp256_tok_s": 1427.4,
+      "tg256_tok_s": 106.2,
+      "tg256_std": 5.3
+    }
+  },
+  "end_to_end": {
+    "Q4_K_M_B512_before": {
+      "size_gb": 2.74,
+      "spec_type": null,
+      "draft": null,
+      "max_think": 512,
+      "early_stop": false,
+      "gpqa": {
+        "n": 30,
+        "correct": 13,
+        "acc": 0.4333,
+        "mean_wall_s": 5.38,
+        "mean_tot_tok": 503.0,
+        "mean_think_tok": 497.0,
+        "eff_tok_s": 93.4,
+        "early_stop_rate": 0.0,
+        "draft_accept": 0.0
+      },
+      "math500": {
+        "n": 30,
+        "correct": 21,
+        "acc": 0.7,
+        "mean_wall_s": 4.47,
+        "mean_tot_tok": 434.2,
+        "mean_think_tok": 425.7,
+        "eff_tok_s": 97.1,
+        "early_stop_rate": 0.0,
+        "draft_accept": 0.0
+      },
+      "humaneval": {
+        "n": 30,
+        "correct": 28,
+        "acc": 0.9333,
+        "mean_wall_s": 2.05,
+        "mean_tot_tok": 187.6,
+        "mean_think_tok": 118.0,
+        "eff_tok_s": 91.6,
+        "early_stop_rate": 0.0,
+        "draft_accept": 0.0
+      }
+    }
+  }
+}
