@@ -1,0 +1,373 @@
+{
+  "gpu": "NVIDIA H200 NVL",
+  "arms": {
+    "gemma4_e2b_2026": {
+      "model": "google/gemma-4-E2B-it",
+      "forced_budget": 0,
+      "tasks": {
+        "gpqa": {
+          "n": 198,
+          "correct": 66,
+          "acc": 0.3333,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1526.8,
+          "tok_p50": 1588,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.2879,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 19.6
+        },
+        "math500": {
+          "n": 500,
+          "correct": 130,
+          "acc": 0.26,
+          "correct_fair": 263,
+          "acc_fair": 0.526,
+          "correct_mv": 361,
+          "acc_mv": 0.722,
+          "boxed_rate": 0.094,
+          "diag_samples": [
+            {
+              "idx": 1,
+              "gold": "p - q",
+              "has_boxed": false,
+              "cand": "q",
+              "tail": "fty \\frac{n-1}{n^3}$, which leads to the same result.\n\nThe result is $p-q$.\n\nFinal check:\n$p = \\zeta(2) = \\frac{\\pi^2}{6}$\n$q = \\zeta(3)$\nThe result is $\\frac{\\pi^2}{6} - \\zeta(3)$.\n\nThe question asks for the answer in terms of $p$ and $q$."
+            },
+            {
+              "idx": 3,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "9",
+              "has_boxed": false,
+              "cand": "196",
+              "tail": "cdot 7^0 = 2$\n$2^2 \\cdot 7^0 = 4$\n$2^0 \\cdot 7^1 = 7$\n$2^1 \\cdot 7^1 = 14$\n$2^2 \\cdot 7^1 = 28$\n$2^0 \\cdot 7^2 = 49$\n$2^1 \\cdot 7^2 = 98$\n$2^2 \\cdot 7^2 = 196$\nThere are 9 divisors.\n\nThe number of positive whole-number divisors of 196 is 9."
+            },
+            {
+              "idx": 4,
+              "gold": "\\text{Evelyn}",
+              "has_boxed": false,
+              "cand": "3.6",
+              "tail": "n: $\\frac{4.5}{1.25} = 3.6$\n*   Briana: $\\frac{2.2}{2.5} = 0.88$\n*   Carla: $\\frac{5.2}{4.25} \\approx 1.22$\n*   Debra: $\\frac{2.8}{5.6} = 0.5$\n*   Angela: $\\frac{1.4}{6.8} \\approx 0.206$\n\nThe largest slope is $3.6$, corresponding to Evelyn."
+            },
+            {
+              "idx": 5,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "42",
+              "has_boxed": false,
+              "cand": "42 \\text{ inches}",
+              "tail": " regular hexagon:**\n    A regular hexagon has 6 equal sides. The perimeter of the hexagon ($P_h$) is $6 \\times s_h$.\n    $$P_h = 6 \\times 7 \\text{ inches}$$\n    $$P_h = 42 \\text{ inches}$$\n\nThe perimeter of the regular hexagon is 42 inches."
+            },
+            {
+              "idx": 6,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "27",
+              "has_boxed": false,
+              "cand": "216",
+              "tail": "$, so $n = 72$.\nThe three consecutive integers are $71, 72, 73$.\n$71 + 72 + 73 = 216$.\nThis is a larger perfect cube than 27.\n\nTherefore, the smallest positive perfect cube that can be written as the sum of three consecutive integers is 27."
+            },
+            {
+              "idx": 7,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "90^\\circ",
+              "has_boxed": false,
+              "cand": "90",
+              "tail": "\n$$\\mathbf{v}_1 \\cdot \\mathbf{v}_2 = \\frac{1}{12} - \\frac{4}{12} + \\frac{3}{12} = \\frac{1 - 4 + 3}{12} = \\frac{0}{12} = 0$$\nSince the dot product is 0, the angle between the lines is $90^\\circ$.\n\nThe angle between the lines is $90$ degrees."
+            },
+            {
+              "idx": 9,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "4",
+              "has_boxed": false,
+              "cand": "5",
+              "tail": "_{n-1}$. Here $n=4$ factors.\n$C_{4-1} = C_3 = \\frac{1}{3+1} \\binom{2\\cdot 3}{3} = \\frac{1}{4} \\binom{6}{3} = \\frac{1}{4} \\cdot \\frac{6 \\cdot 5 \\cdot 4}{3 \\cdot 2 \\cdot 1} = \\frac{20}{4} = 5$.\n\nThe 5 ways to parenthesize $2 \\cdot 3 \\cdot 4 \\"
+            },
+            {
+              "idx": 11,
+              "gold": "\\frac{3}{56}",
+              "has_boxed": false,
+              "cand": "p(x)",
+              "tail": " we must have $\\deg(h(x)+x) = 7$ and $\\deg(x^2-1)=2$, so $\\deg(p) = 7-2 = 5$. This is consistent.\nThe leading term of $h(x)$ is $a_5 x^7$.\nThe leading term of $h(x)+x$ is $a_5 x^7$.\nThe leading term of $p(x)$ is $\\frac{a_5 x^7}{x^2} = a_5 x"
+            },
+            {
+              "idx": 12,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "284",
+              "has_boxed": false,
+              "cand": "} 284$$",
+              "tail": "4, 55, 110\\}$.\nSum:\n$(1+2+4) + (5+10+20) + (11+22+44) + (55+110)$\n$= 7 + 35 + 77 + 165$\n$= 42 + 77 + 165$\n$= 119 + 165$\n$= 284$.\n\nThe sum of the proper divisors of the sum of the proper divisors of 284 is 284.\n\n$$\\text{Final Answer: } 284$$"
+            },
+            {
+              "idx": 13,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "5",
+              "has_boxed": false,
+              "cand": "5",
+              "tail": "e for $h$, divide both sides of the equation by $9\\pi$:\n$$h = \\frac{45\\pi}{9\\pi}$$\n\nCancel out $\\pi$ from the numerator and the denominator:\n$$h = \\frac{45}{9}$$\n\nPerform the division:\n$$h = 5$$\n\nThe height of the cylinder is 5 centimeters."
+            },
+            {
+              "idx": 14,
+              "gold": "\\sqrt{51}",
+              "has_boxed": false,
+              "cand": "10",
+              "tail": "90^\\circ$.\n2. $\\sin D = 0.7 = \\frac{7}{10}$.\n3. $EF = 7$ (from the label).\n\nIn a right triangle, $\\sin D = \\frac{\\text{Opposite}}{\\text{Hypotenuse}} = \\frac{EF}{DE}$.\n$\\frac{EF}{DE} = \\frac{7}{10}$.\n$\\frac{7}{DE} = \\frac{7}{10}$.\n$DE = 10$."
+            },
+            {
+              "idx": 15,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "6 - 5i",
+              "has_boxed": false,
+              "cand": "6 - 5i",
+              "tail": "$$= 1 + i - 3i - 3i^2$$\nSince $i^2 = -1$:\n$$= 1 - 2i - 3(-1)$$\n$$= 1 - 2i + 3$$\n$$= 4 - 2i$$\n\nFinally, find $w$ using the rotation formula $w = c + (z - c) e^{i\\theta}$:\n$$w = (2 - 3i) + (4 - 2i)$$\n$$w = (2 + 4) + (-3 - 2)i$$\n$$w = 6 - 5i$$"
+            }
+          ],
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1098.8,
+          "tok_p50": 925,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.204,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 33.1
+        },
+        "humaneval": {
+          "n": 164,
+          "correct": 132,
+          "acc": 0.8049,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 440.8,
+          "tok_p50": 328,
+          "tok_p90": 828,
+          "tok_max": 2048,
+          "trunc_rate": 0.0366,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 15.4
+        },
+        "mbpp": {
+          "n": 257,
+          "correct": 200,
+          "acc": 0.7782,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 403.9,
+          "tok_p50": 195,
+          "tok_p90": 1027,
+          "tok_max": 2048,
+          "trunc_rate": 0.0428,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 22.1
+        },
+        "lcb_v6": {
+          "n": 175,
+          "correct": 51,
+          "acc": 0.2914,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1380.3,
+          "tok_p50": 1879,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.48,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 162.6
+        },
+        "ifeval": {
+          "n": 541,
+          "correct": 419,
+          "acc": 0.7745,
+          "inst_strict_acc": 0.8417,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 393.0,
+          "tok_p50": 307,
+          "tok_p90": 860,
+          "tok_max": 2048,
+          "trunc_rate": 0.0037,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 15.6
+        }
+      }
+    },
+    "gemma4_e4b_2026": {
+      "model": "google/gemma-4-E4B-it",
+      "forced_budget": 0,
+      "tasks": {
+        "gpqa": {
+          "n": 198,
+          "correct": 88,
+          "acc": 0.4444,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1522.7,
+          "tok_p50": 1569,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.3636,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 30.1
+        },
+        "math500": {
+          "n": 500,
+          "correct": 105,
+          "acc": 0.21,
+          "correct_fair": 285,
+          "acc_fair": 0.57,
+          "correct_mv": 390,
+          "acc_mv": 0.78,
+          "boxed_rate": 0.042,
+          "diag_samples": [
+            {
+              "idx": 1,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "p - q",
+              "has_boxed": false,
+              "cand": "p - q.",
+              "tail": "]\n\nThe second sum is:\n\\[\\sum_{n = 2}^\\infty \\frac{1}{n^3} = \\left( \\sum_{n = 1}^\\infty \\frac{1}{n^3} \\right) - \\frac{1}{1^3} = q - 1.\\]\n\nSubstituting these back into the expression for $S$:\n\\[S = (p - 1) - (q - 1) = p - 1 - q + 1 = p - q.\\]"
+            },
+            {
+              "idx": 3,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "9",
+              "has_boxed": false,
+              "cand": "196",
+              "tail": "r divisors of 196 are:\n$2^0 \\times 7^0 = 1$\n$2^1 \\times 7^0 = 2$\n$2^2 \\times 7^0 = 4$\n$2^0 \\times 7^1 = 7$\n$2^1 \\times 7^1 = 14$\n$2^2 \\times 7^1 = 28$\n$2^0 \\times 7^2 = 49$\n$2^1 \\times 7^2 = 98$\n$2^2 \\times 7^2 = 196$\n\nThere are 9 divisors."
+            },
+            {
+              "idx": 4,
+              "gold": "\\text{Evelyn}",
+              "has_boxed": false,
+              "cand": "3.6",
+              "tail": "Average Speed}_A \\approx 0.2059$$\n\nNow, we compare the average speeds:\n*   Evelyn: $3.6$\n*   Briana: $0.88$\n*   Carla: $\\approx 1.22$\n*   Debra: $0.5$\n*   Angela: $\\approx 0.21$\n\nThe greatest average speed is $3.6$, which belongs to Evelyn."
+            },
+            {
+              "idx": 7,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "90^\\circ",
+              "has_boxed": false,
+              "cand": "90^\\circ",
+              "tail": "ft(-\\frac{1}{4}\\right) = \\frac{1}{12} - \\frac{1}{3} + \\frac{1}{4}\\]\n\\[\\mathbf{v}_1 \\cdot \\mathbf{v}_2 = \\frac{1}{12} - \\frac{4}{12} + \\frac{3}{12} = \\frac{1 - 4 + 3}{12} = \\frac{0}{12} = 0\\]\nAgain, $\\cos \\theta = 0$, so $\\theta = 90^\\circ$."
+            },
+            {
+              "idx": 9,
+              "gold": "4",
+              "has_boxed": false,
+              "cand": "k",
+              "tail": "2 \\cdot ((3 \\cdot 4) \\cdot 5 + 1))$ - This is not a valid structure for the 14 ways.\n\nLet's use the standard Catalan structure for $a_1 \\circ_1 a_2 \\circ_2 a_3 \\circ_3 a_4 \\circ_4 a_5$. The split point $k$ is where the last operation occurs"
+            },
+            {
+              "idx": 10,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "2220",
+              "has_boxed": false,
+              "cand": "2222220 > 2220",
+              "tail": "s ending in 0 is $2222220$.\n$2222220 > 2220$.\n\nSince we found a solution in Case 1, and any solution in Case 2 or higher will have more digits (and thus be larger), the least positive integer multiple of 30 with only digits 0 and 2 is 2220."
+            },
+            {
+              "idx": 11,
+              "gold": "\\frac{3}{56}",
+              "has_boxed": false,
+              "cand": "k",
+              "tail": "o $a_5 = a$.\n\nLHS $x^6$ term: $a_4 x^6$.\nRHS $x^6$ term: $a \\cdot (\\text{coeff of } x^5 \\text{ in } P(x)) + b \\cdot (\\text{coeff of } x^6 \\text{ in } P(x))$.\nLet $S_k$ be the elementary symmetric polynomial of degree $k$ in $\\{2, 3, 4, 5, 6"
+            },
+            {
+              "idx": 12,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "284",
+              "has_boxed": false,
+              "cand": "284",
+              "tail": ") = 504$$\nThe sum of the proper divisors of 220, let's call it $R$, is:\n$$R = S(220) - 220 = 504 - 220 = 284$$\n\nThe question asks for the sum of the proper divisors of the sum of the proper divisors of 284, which is $R$.\n\nFinal Answer: 284."
+            },
+            {
+              "idx": 13,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "5",
+              "has_boxed": false,
+              "cand": "5",
+              "tail": "e for $h$, divide both sides of the equation by $9\\pi$:\n$$h = \\frac{45\\pi}{9\\pi}$$\n\nCancel out $\\pi$ from the numerator and the denominator:\n$$h = \\frac{45}{9}$$\n\nPerform the division:\n$$h = 5$$\n\nThe height of the cylinder is 5 centimeters."
+            },
+            {
+              "idx": 15,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "6 - 5i",
+              "has_boxed": false,
+              "cand": "6 - 5i",
+              "tail": "(-1)$$\n$$(z - c) e^{i\\frac{\\pi}{4}} = 1 - 2i + 3$$\n$$(z - c) e^{i\\frac{\\pi}{4}} = 4 - 2i$$\n\nFinally, we find $w$ using the relation $w = c + (z - c) e^{i\\frac{\\pi}{4}}$:\n$$w = (2 - 3i) + (4 - 2i)$$\n$$w = (2 + 4) + (-3 - 2)i$$\n$$w = 6 - 5i$$"
+            },
+            {
+              "idx": 16,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "-50",
+              "has_boxed": false,
+              "cand": "-50",
+              "tail": " + \\dots + 99(-1)^{100} + 100(-1)^{101}$$\n$$S = 1 - 2 + 3 - 4 + \\dots + 99 - 100$$\n\nGrouping the terms:\n$$S = (1-2) + (3-4) + \\dots + (99-100)$$\n$$S = \\sum_{k=1}^{50} ((2k-1) - 2k)$$\n$$S = \\sum_{k=1}^{50} (-1)$$\n$$S = 50 \\times (-1) = -50$$"
+            },
+            {
+              "idx": 18,
+              "gold": "28",
+              "has_boxed": false,
+              "cand": "AB",
+              "tail": "onsider the transversal $AB$ cutting parallel lines $L$ and $BC$. However, $124^{\\circ}$ is an angle *at* $A$.\n\nLet $\\alpha$ be the angle that $AB$ makes with the downward vertical line.\nThe angle $124^{\\circ}$ is the angle between $AB$ and"
+            }
+          ],
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 916.2,
+          "tok_p50": 748,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.126,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 42.6
+        },
+        "humaneval": {
+          "n": 164,
+          "correct": 150,
+          "acc": 0.9146,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 389.8,
+          "tok_p50": 306,
+          "tok_p90": 709,
+          "tok_max": 2048,
+          "trunc_rate": 0.0244,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 19.5
+        },
+        "mbpp": {
+          "n": 257,
+          "correct": 214,
+          "acc": 0.8327,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 321.8,
+          "tok_p50": 187,
+          "tok_p90": 697,
+          "tok_max": 2048,
+          "trunc_rate": 0.0078,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 30.0
+        },
+        "lcb_v6": {
+          "n": 175,
+          "correct": 61,
+          "acc": 0.3486,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1335.6,
+          "tok_p50": 1574,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.4514,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 192.1
+        },
+        "ifeval": {
+          "n": 541,
+          "correct": 449,
+          "acc": 0.8299,
+          "inst_strict_acc": 0.8801,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 394.6,
+          "tok_p50": 296,
+          "tok_p90": 860,
+          "tok_max": 2048,
+          "trunc_rate": 0.0037,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 21.8
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "gpu": "NVIDIA H200 NVL",
+  "arms": {
+    "devstral_small2_24b_2026": {
+      "model": "mistralai/Devstral-Small-2-24B-Instruct-2512",
+      "forced_budget": 0,
+      "tasks": {
+        "gpqa": {
+          "n": 198,
+          "correct": 104,
+          "acc": 0.5253,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 726.2,
+          "tok_p50": 607,
+          "tok_p90": 1302,
+          "tok_max": 2048,
+          "trunc_rate": 0.0455,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 33.6
+        },
+        "math500": {
+          "n": 500,
+          "correct": 355,
+          "acc": 0.71,
+          "correct_fair": 356,
+          "acc_fair": 0.712,
+          "correct_mv": 392,
+          "acc_mv": 0.784,
+          "boxed_rate": 0.802,
+          "diag_samples": [
+            {
+              "idx": 7,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "90^\\circ",
+              "has_boxed": true,
+              "cand": "90",
+              "tail": "rac{y}{-12} = \\frac{z}{-3} \\]\n\nThis gives the direction vector \\(\\vec{v}_2 = (2, -12, -3)\\).\n\nAgain, the dot product is zero, confirming the angle is \\(90^\\circ\\).\n\n### Conclusion\nThe angle between the two lines is \\(90^\\circ\\).\n\n\\boxed{90}"
+            },
+            {
+              "idx": 9,
+              "gold": "4",
+              "has_boxed": false,
+              "cand": "4. \\(((2 \\cdot 3) \\cdot (4 \\cdot 5 + 1)) = 6 \\cdot",
+              "tail": "1. \\(2 \\cdot (3 \\cdot (4 \\cdot 5 + 1)) = 2 \\cdot (3 \\cdot 21) = 126\\)\n2. \\((2 \\cdot 3 \\cdot (4 \\cdot 5 + 1)) = 6 \\cdot 21 = 126\\)\n3. \\((2 \\cdot (3 \\cdot 4 \\cdot 5 + 1)) = 2 \\cdot 61 = 122\\)\n4. \\(((2 \\cdot 3) \\cdot (4 \\cdot 5 + 1)) = 6 \\cdot"
+            },
+            {
+              "idx": 11,
+              "gold": "\\frac{3}{56}",
+              "has_boxed": true,
+              "cand": "\\dfrac{1}{9}",
+              "tail": "\\( q(1) \\) gives the correct value, and the constant \\( C \\) is correctly determined.\n4. Substituting \\( x = 8 \\) and simplifying leads to the final result.\n\n### Conclusion\nThe value of \\( p(8) \\) is \\( \\frac{1}{9} \\).\n\n\\boxed{\\dfrac{1}{9}}"
+            },
+            {
+              "idx": 14,
+              "gold": "\\sqrt{51}",
+              "has_boxed": true,
+              "cand": "10",
+              "tail": " \\) is the side opposite to angle \\( D \\), and \\( DE \\) is the hypotenuse.\n\n3. **Set Up the Equation:**\n   \\[\n   0.7 = \\frac{7}{DE}\n   \\]\n\n4. **Solve for \\( DE \\):**\n   \\[\n   DE = \\frac{7}{0.7} = 10\n   \\]\n\n**Final Answer:**\n\\[\n\\boxed{10}\n\\]"
+            },
+            {
+              "idx": 18,
+              "gold": "28",
+              "has_boxed": false,
+              "cand": "x^{\\circ}",
+              "tail": "angle.\n\nSince the triangle is isosceles with AB = BC, the base angles are equal.\n\nThe angle between AB and the horizontal is $124^{\\circ}$.\n\nThe angle between AC and the horizontal is $x^{\\circ}$.\n\nThe angle between AB and AC is $124^{\\circ"
+            },
+            {
+              "idx": 23,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "x=5",
+              "has_boxed": true,
+              "cand": "5",
+              "tail": "ion is within the domain, it might not satisfy the original equation after squaring. Hence, verification is crucial.\n\n### Conclusion\n\nAfter solving the equation and verifying the solutions, the only valid solution is \\( x = 5 \\).\n\n\\boxed{5}"
+            },
+            {
+              "idx": 25,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "1,-2",
+              "has_boxed": true,
+              "cand": "1",
+              "tail": "-2) = \\frac{1}{2}(-2)^2 + \\frac{3}{2}(-2) - 1 = \\frac{1}{2}(4) - 3 - 1 = 2 - 3 - 1 = -2 \\]\nWhich matches \\( f(-2) = -2 \\).\n\n### Conclusion\nThe only integer solutions to \\( f(n) = n \\) are \\( n = 1 \\) and \\( n = -2 \\).\n\n\\boxed{-2}, \\boxed{1}"
+            },
+            {
+              "idx": 26,
+              "gold": "144",
+              "has_boxed": false,
+              "cand": "Option 1: Using Inclusion-Exclusion Principle",
+              "tail": "ep 10: Using Linear Permutation and Adjusting for Circular\n\nPerhaps I can fix one person and then arrange the rest linearly.\n\n1. **Fix Pierre's position**: Since the table is round, fixing Pierre's position breaks the rotational symmetry.\n2"
+            },
+            {
+              "idx": 31,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "11\\sqrt2",
+              "has_boxed": true,
+              "cand": "11\\sqrt{2}",
+              "tail": "lify the Square Root**:\n   Take the square root of the perfect square and leave the remaining factor under the radical.\n   \\[\n   \\sqrt{2 \\times 121} = \\sqrt{121} \\times \\sqrt{2} = 11\\sqrt{2}\n   \\]\n\n**Final Answer**:\n\\[\n\\boxed{11\\sqrt{2}}\n\\]"
+            },
+            {
+              "idx": 36,
+              "gold": "3, 5, 7",
+              "has_boxed": true,
+              "cand": "7",
+              "tail": "n\nFrom the first part, we have $x = 5$. From the second part, we have $x = 3$ and $x = 7$.\n\nThis matches the roots obtained from the previous method.\n\n### Final Answer\nThe roots of the equation are $\\boxed{3}$, $\\boxed{5}$, and $\\boxed{7}$."
+            },
+            {
+              "idx": 41,
+              "gold": "17",
+              "has_boxed": true,
+              "cand": "5",
+              "tail": "\nHowever, this does not satisfy \\(x > 7\\).\n\n**Final Answer (Assuming a Possible Error in the Problem)**\n\n\\[\n\\boxed{5}\n\\]\n\n**Note:** There might be an error in the problem statement as the given points do not yield a solution with \\(x > 7\\)."
+            },
+            {
+              "idx": 43,
+              "gold": "70 \\sqrt{2}",
+              "has_boxed": false,
+              "cand": "\\sqrt{y^2 + 900}",
+              "tail": "y-30)^2}\\). But \\(\\sqrt{y^2 + 900} = \\sqrt{y^2 + 30^2}\\) is not the same as \\(\\sqrt{(y-30)^2}\\) because \\(\\sqrt{(y-30)^2} = |y - 30|\\).\n\n   **Simpler Approach**: Maybe the term \\(\\sqrt{y^2 + 900}\\) is the distance from \\((0, y)\\) to \\((0, 3"
+            }
+          ],
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1068.8,
+          "tok_p50": 957,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.2,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 85.7
+        },
+        "humaneval": {
+          "n": 164,
+          "correct": 139,
+          "acc": 0.8476,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 196.4,
+          "tok_p50": 172,
+          "tok_p90": 336,
+          "tok_max": 645,
+          "trunc_rate": 0.0,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 16.3
+        },
+        "mbpp": {
+          "n": 257,
+          "correct": 203,
+          "acc": 0.7899,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 56.3,
+          "tok_p50": 36,
+          "tok_p90": 104,
+          "tok_max": 365,
+          "trunc_rate": 0.0,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 19.4
+        },
+        "lcb_v6": {
+          "n": 175,
+          "correct": 52,
+          "acc": 0.2971,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1135.1,
+          "tok_p50": 943,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.2971,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 157.4
+        },
+        "ifeval": {
+          "n": 541,
+          "correct": 400,
+          "acc": 0.7394,
+          "inst_strict_acc": 0.8165,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 400.0,
+          "tok_p50": 270,
+          "tok_p90": 913,
+          "tok_max": 2048,
+          "trunc_rate": 0.0185,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 39.5
+        }
+      }
+    },
+    "nemotron35_bolt_e4b_2026": {
+      "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "forced_budget": 0,
+      "tasks": {
+        "gpqa": {
+          "n": 198,
+          "correct": 93,
+          "acc": 0.4697,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1374.9,
+          "tok_p50": 1385,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.2475,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 27.8
+        }
+      }
+    },
+    "ministral3_14b_2026": {
+      "model": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+      "forced_budget": 0,
+      "tasks": {
+        "gpqa": {
+          "n": 198,
+          "correct": 104,
+          "acc": 0.5253,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 882.0,
+          "tok_p50": 725,
+          "tok_p90": 1846,
+          "tok_max": 2048,
+          "trunc_rate": 0.096,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 34.9
+        },
+        "math500": {
+          "n": 500,
+          "correct": 347,
+          "acc": 0.694,
+          "correct_fair": 349,
+          "acc_fair": 0.698,
+          "correct_mv": 390,
+          "acc_mv": 0.78,
+          "boxed_rate": 0.774,
+          "diag_samples": [
+            {
+              "idx": 7,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "90^\\circ",
+              "has_boxed": true,
+              "cand": "90",
+              "tail": "\\theta = \\cos^{-1}(0) = 90^\\circ\\).\n\n### Verification\nIt's always good to double-check. The dot product is indeed zero, confirming that the vectors are orthogonal.\n\n### Conclusion\nThe angle between the two lines is \\(90^\\circ\\).\n\n\\boxed{90}"
+            },
+            {
+              "idx": 9,
+              "gold": "4",
+              "has_boxed": false,
+              "cand": "2 \\cdot 3 \\cdot 4 \\cdot 5 + 1",
+              "tail": "other combination?\n\nLet's think about the addition being part of a larger expression but not necessarily at the end.\n\n- \\(2 \\cdot (3 \\cdot (4 + (5 \\cdot 1)))\\): But the original expression is \\(2 \\cdot 3 \\cdot 4 \\cdot 5 + 1\\), not \\(2 \\cdot"
+            },
+            {
+              "idx": 11,
+              "gold": "\\frac{3}{56}",
+              "has_boxed": false,
+              "cand": "7",
+              "tail": "ctually, \\( s(x) \\) is \\( (x^2 - 1) p(x) - x \\). The term \\( (x^2 - 1) p(x) \\) is degree 7, and \\( -x \\) is degree 1.\n\nBut \\( s(x) \\) has roots at \\( x = 2 \\) to \\( x = 7 \\). So, \\( s(x) \\) can be written as:\n\\[ s(x) = (x - 2)(x - 3)...(x -"
+            },
+            {
+              "idx": 15,
+              "gold": "6 - 5i",
+              "has_boxed": false,
+              "cand": "\\begin{pmatrix} \\cos \\theta & -\\sin \\theta \\\\ \\sin \\theta & \\cos \\theta \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatri",
+              "tail": "tion. The correct application is:\n\\[ \\begin{pmatrix} x' \\\\ y' \\end{pmatrix} = \\begin{pmatrix} \\cos \\theta & -\\sin \\theta \\\\ \\sin \\theta & \\cos \\theta \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix} \\]\n\nSo:\n\\[ x' = \\cos \\theta \\cdot x - \\"
+            },
+            {
+              "idx": 18,
+              "gold": "28",
+              "has_boxed": true,
+              "cand": "62",
+              "tail": "AB \\) and the horizontal line due to the parallel lines. Therefore:\n\n\\[\nx = 124^\\circ\n\\]\n\nGiven the confusion, the most plausible solution based on the isosceles triangle property is:\n\n\\[\nx = 62^\\circ\n\\]\n\n**Final Answer:**\n\n\\[\n\\boxed{62}\n\\]"
+            },
+            {
+              "idx": 19,
+              "gold": "3",
+              "has_boxed": false,
+              "cand": "Attempting Factorization",
+              "tail": " \\), \\( D < 0 \\), meaning one real root and two complex conjugate roots.\n\nBut, is \\( a = 3 \\) the minimal value? What about \\( a \\) values less than 3 but still giving all real roots?\n\n### Step 7: Using Calculus and Vieta's Formulas\nPerhaps"
+            },
+            {
+              "idx": 21,
+              "gold": "13535",
+              "has_boxed": false,
+              "cand": "6768 - 1144\\sqrt{35}",
+              "tail": "t{35} \\times 12 = -576\\sqrt{35}\\)\n4. \\(48\\sqrt{35} \\times 2\\sqrt{35} = 96 \\times 35 = 3360\\)\n\nNow, combine them:\n\\[ y^6 = 3408 - 568\\sqrt{35} - 576\\sqrt{35} + 3360 = (3408 + 3360) - (568 + 576)\\sqrt{35} = 6768 - 1144\\sqrt{35} \\]\n\n### Step 1"
+            },
+            {
+              "idx": 23,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "x=5",
+              "has_boxed": true,
+              "cand": "5",
+              "tail": "5 \\). However, as seen in the verification step, only \\( x = 5 \\) satisfies the original equation.\n\n### Conclusion\n\nAfter solving and verifying, the only valid solution to the equation \\( x = \\sqrt{11 - 2x} + 4 \\) is \\( x = 5 \\).\n\n\\boxed{5}"
+            },
+            {
+              "idx": 25,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "1,-2",
+              "has_boxed": true,
+              "cand": "1",
+              "tail": " f(-2) = \\frac{1}{2}(-2)^2 + \\frac{3}{2}(-2) - 1 = \\frac{4}{2} - 3 - 1 = 2 - 3 - 1 = -2 \\]\nWhich matches \\( f(-2) = -2 \\).\n\n### Conclusion\nThe only integer solutions to \\( f(n) = n \\) are \\( n = 1 \\) and \\( n = -2 \\).\n\n\\boxed{-2}, \\boxed{1}"
+            },
+            {
+              "idx": 26,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "144",
+              "has_boxed": false,
+              "cand": "Case 1: Exactly Two of Them Are Adjacent",
+              "tail": "remaining 4 people.\n\n- First, arrange the remaining 4 people in a circle: (4-1)! = 6.\n- Then, place the 3 people in the gaps: C(4,3) * 3! = 24.\n\nTotal: 6 * 24 = 144.\n\nThis matches the previous result.\n\n### Final Answer\nThe number of ways to"
+            },
+            {
+              "idx": 31,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "11\\sqrt2",
+              "has_boxed": true,
+              "cand": "11 \\sqrt{2}",
+              "tail": "omes from using the prime factorization method. The only perfect square factor of 242 is 121 (11\u00b2), which leads to the simplified form 11\u221a2.\n\n### Final Answer\n\nAfter careful consideration, the simplified form of \u221a242 is:\n\\boxed{11 \\sqrt{2}}"
+            },
+            {
+              "idx": 36,
+              "gold": "3, 5, 7",
+              "has_boxed": true,
+              "cand": "7",
+              "tail": "ferent methods, we've arrived at the same roots. The equation \\((x - 3)^3 + (x - 7)^3 = (2x - 10)^3\\) has three real roots: \\( x = 3, 5, 7 \\).\n\n### Final Answer\n\nThe roots of the equation are \\(\\boxed{3}\\), \\(\\boxed{5}\\), and \\(\\boxed{7}\\)."
+            }
+          ],
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1091.3,
+          "tok_p50": 1007,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.226,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 88.4
+        },
+        "humaneval": {
+          "n": 164,
+          "correct": 135,
+          "acc": 0.8232,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 138.6,
+          "tok_p50": 113,
+          "tok_p90": 207,
+          "tok_max": 2048,
+          "trunc_rate": 0.0061,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 25.6
+        },
+        "mbpp": {
+          "n": 257,
+          "correct": 197,
+          "acc": 0.7665,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 67.5,
+          "tok_p50": 39,
+          "tok_p90": 121,
+          "tok_max": 2048,
+          "trunc_rate": 0.0039,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 33.3
+        },
+        "lcb_v6": {
+          "n": 175,
+          "correct": 48,
+          "acc": 0.2743,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1238.1,
+          "tok_p50": 1105,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.3943,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 156.1
+        },
+        "ifeval": {
+          "n": 541,
+          "correct": 369,
+          "acc": 0.6821,
+          "inst_strict_acc": 0.7746,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 593.6,
+          "tok_p50": 391,
+          "tok_p90": 1618,
+          "tok_max": 2048,
+          "trunc_rate": 0.0536,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 48.1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "gpu": "NVIDIA H200 NVL",
+  "arms": {
+    "qwen35_9b_math_audit": {
+      "model": "Qwen/Qwen3.5-9B",
+      "forced_budget": 0,
+      "tasks": {
+        "math500": {
+          "n": 500,
+          "correct": 392,
+          "acc": 0.784,
+          "correct_fair": 394,
+          "acc_fair": 0.788,
+          "correct_mv": 424,
+          "acc_mv": 0.848,
+          "boxed_rate": 0.852,
+          "diag_samples": [
+            {
+              "idx": 7,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "90^\\circ",
+              "has_boxed": true,
+              "cand": "90",
+              "tail": "Since the dot product is 0, the vectors are orthogonal (perpendicular).\n\\[\\cos \\theta = \\frac{|0|}{\\|\\mathbf{v}_1\\| \\|\\mathbf{v}_2\\|} = 0\\]\nTherefore, $\\theta = \\arccos(0) = 90^\\circ$.\n\nThe angle between the lines is $90^\\circ$.\n\n\\boxed{90}"
+            },
+            {
+              "idx": 9,
+              "gold": "4",
+              "has_boxed": false,
+              "cand": "126",
+              "tail": "$.\n**Count: {144}**\n\n**Root is the middle $\\cdot$ (between 3 and 4):**\nStructure: $(2 \\cdot 3) \\cdot (4 \\cdot 5 + 1)$.\nLeft: $2 \\cdot 3 = 6$.\nRight: $4 \\cdot 5 + 1$.\n   - Sub-root $+$: $(4 \\cdot 5) + 1 = 21$. Value: $6 \\cdot 21 = 126$.\n   -"
+            },
+            {
+              "idx": 11,
+              "gold": "\\frac{3}{56}",
+              "has_boxed": false,
+              "cand": "-\\frac{29}{20160}",
+              "tail": "the fraction: Divide by 9.\n$27 / 9 = 3$.\n$40320 / 9 = 4480$.\nSo $b = -\\frac{3}{4480}$.\n\nSubtract equation (2) from (1):\n$(a + b) - (-a + b) = -\\frac{1}{720} - \\frac{1}{20160}$.\n$2a = -\\frac{28}{20160} - \\frac{1}{20160} = -\\frac{29}{20160}$."
+            },
+            {
+              "idx": 17,
+              "gold": "\\pi",
+              "has_boxed": false,
+              "cand": "k",
+              "tail": "$. Same function.\nSo $c = -\\pi$ is also a solution.\nLet's test $c = 2\\pi$: Same as $c=0$.\nLet's test $c = -2\\pi$: Same as $c=0$.\n\nThe possible values for $c$ are of the form $(2k+1)\\pi$ where $k$ is an integer.\nThe set of values is $\\{\\dots"
+            },
+            {
+              "idx": 18,
+              "gold": "28",
+              "has_boxed": false,
+              "cand": "62^{\\circ}",
+              "tail": "e know the angle between the horizontal line to the right of $A$ and the segment $AB$ is $56^{\\circ}$ (calculated as $180 - 124$).\n    *   We know the angle $\\angle BAC$ (the angle between $AB$ and $AC$) is $62^{\\circ}$.\n    *   The angle $"
+            },
+            {
+              "idx": 21,
+              "gold": "13535",
+              "has_boxed": true,
+              "cand": "6911",
+              "tail": "1 < x^6 < 6912 $$\n\n### Step 4: Conclusion\nThe value of $x^6$ is strictly between $6911$ and $6912$.\nThe greatest integer less than $x^6$ is the floor of $x^6$, denoted as $\\lfloor x^6 \\rfloor$.\n$$ \\lfloor x^6 \\rfloor = 6911 $$\n\n\\boxed{6911}"
+            },
+            {
+              "idx": 23,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "x=5",
+              "has_boxed": true,
+              "cand": "5",
+              "tail": "q \\text{RHS}$$\nAdditionally, $x = 1$ does not satisfy the condition $x \\ge 4$ derived from $x - 4 = \\sqrt{\\dots}$. Thus, $x = 1$ is an extraneous solution.\n\n### Conclusion\nThe only value of $x$ that satisfies the equation is $5$.\n\n\\boxed{5}"
+            },
+            {
+              "idx": 25,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "1,-2",
+              "has_boxed": true,
+              "cand": "-2, 1",
+              "tail": ". These numbers are $2$ and $-1$.\n\\[(n + 2)(n - 1) = 0\\]\n\nThe solutions are:\n\\[n = -2 \\quad \\text{or} \\quad n = 1\\]\n\nBoth $-2$ and $1$ are integers.\n\n**Conclusion:**\nThe integers $n$ satisfying the condition are $-2$ and $1$.\n\n\\boxed{-2, 1}"
+            },
+            {
+              "idx": 26,
+              "gold": "144",
+              "has_boxed": false,
+              "cand": "\\{P, R, T\\}",
+              "tail": " Principle\n$$ |A \\cup B \\cup C| = (240 + 240 + 240) - (48 + 48 + 48) + 0 $$\n$$ |A \\cup B \\cup C| = 720 - 144 = 576 $$\n\nThis is the number of arrangements where **at least one pair** of $\\{P, R, T\\}$ sits together.\n\n### Step 7: Calculate the"
+            },
+            {
+              "idx": 31,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "11\\sqrt2",
+              "has_boxed": true,
+              "cand": "11\\sqrt{2}",
+              "tail": "2} \\times \\sqrt{2}$$\n\n**Step 3: Simplify the perfect square**\nSince $\\sqrt{11^2} = 11$:\n$$\\sqrt{242} = 11\\sqrt{2}$$\n\nThe number $2$ has no perfect square factors other than $1$, so the expression is in its simplest form.\n\n\\boxed{11\\sqrt{2}}"
+            },
+            {
+              "idx": 43,
+              "gold": "70 \\sqrt{2}",
+              "has_boxed": false,
+              "cand": "\\sqrt{x^2 + (y-20)^2}",
+              "tail": "      Let's try a different coordinate transformation.\n        Let the points be:\n        $A = (0, 20)$\n        $B = (30, 0)$\n        $C = (40, 50)$\n        And the variable point is $P(x, y)$.\n        Then $PA = \\sqrt{x^2 + (y-20)^2}$. Not"
+            },
+            {
+              "idx": 60,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "(6,31,-1)",
+              "has_boxed": false,
+              "cand": "-1",
+              "tail": " 5(6) + 3(31) = -63 - 30 + 93 = -93 + 93 = 0$. Correct.\nEq 2: $190 - 11(6) - 4(31) = 190 - 66 - 124 = 190 - 190 = 0$. Correct.\nEq 3: $-54 + 4(6) + 31 + (-1) = -54 + 24 + 31 - 1 = -54 + 54 = 0$. Correct.\n\nThe values are $p=6, q=31, r=-1$.\n\n\\"
+            }
+          ],
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 975.4,
+          "tok_p50": 803,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.148,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 57.3
+        }
+      }
+    },
+    "gemma4_12b_2026": {
+      "model": "google/gemma-4-12B-it",
+      "forced_budget": 0,
+      "tasks": {
+        "gpqa": {
+          "n": 198,
+          "correct": 126,
+          "acc": 0.6364,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 935.2,
+          "tok_p50": 843,
+          "tok_p90": 1514,
+          "tok_max": 2048,
+          "trunc_rate": 0.0758,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 44.5
+        },
+        "math500": {
+          "n": 500,
+          "correct": 437,
+          "acc": 0.874,
+          "correct_fair": 437,
+          "acc_fair": 0.874,
+          "correct_mv": 468,
+          "acc_mv": 0.936,
+          "boxed_rate": 0.96,
+          "diag_samples": [
+            {
+              "idx": 7,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "90^\\circ",
+              "has_boxed": true,
+              "cand": "90",
+              "tail": " (3)(2) + (2)(-12) + (-6)(-3) = 6 - 24 + 18 = 0\\]\nSince the dot product is 0, the vectors are orthogonal.\n\n\\[\\cos \\theta = \\frac{0}{\\|\\vec{v_1}\\| \\|\\vec{v_2}\\|} = 0\\]\nThe angle $\\theta$ such that $\\cos \\theta = 0$ is $90^\\circ$.\n\n\\boxed{90}"
+            },
+            {
+              "idx": 11,
+              "gold": "\\frac{3}{56}",
+              "has_boxed": false,
+              "cand": "1",
+              "tail": "$.\nLet's re-check $Q(1)$ and $Q(-1)$.\n$Q(1) = (1-2)(1-3)(1-4)(1-5)(1-6)(1-7)(1-a)C = 720C(1-a) = -1$.\n$Q(-1) = (-1-2)(-1-3)(-1-4)(-1-5)(-1-6)(-1-7)(-1-a)C = -2016C(-1-a) = 2016C(1+a) = 1$.\n$720C - 720Ca = -1$\n$2016C + 2016Ca = 1$\n$C(720 - 7"
+            },
+            {
+              "idx": 17,
+              "gold": "\\pi",
+              "has_boxed": true,
+              "cand": "3\\pi/2",
+              "tail": "c = \\pi$.\n    However, checking the graph at $x=0$, $y = 2\\sin(c)+1$. At $x=0$, the graph is at $y=-1$.\n    $-1 = 2\\sin(c) + 1 \\implies \\sin(c) = -1$.\n    The smallest positive $c$ for $\\sin(c) = -1$ is $c = \\frac{3\\pi}{2}$.\n\n\\boxed{3\\pi/2}"
+            },
+            {
+              "idx": 18,
+              "gold": "28",
+              "has_boxed": true,
+              "cand": "56",
+              "tail": "e label position) or if $x$ is an interior angle, the linear pair relationship is the most standard interpretation of such a diagram. Given the labels, $x$ and $124$ are adjacent angles on a straight line.\n\n$x = 180 - 124 = 56$.\n\n\\boxed{56}"
+            },
+            {
+              "idx": 23,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "x=5",
+              "has_boxed": true,
+              "cand": "5",
+              "tail": "radical step $x - 4 = \\sqrt{11-2x}$, the right side (a principal square root) must be non-negative. Therefore, $x - 4 \\ge 0$, which means $x \\ge 4$. Since $1 < 4$, $x=1$ is immediately disqualified.\n\nThe only solution is $x = 5$.\n\n\\boxed{5}"
+            },
+            {
+              "idx": 25,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "1,-2",
+              "has_boxed": true,
+              "cand": "-2, 1",
+              "tail": "2}n^2 + \\frac{3}{2}n - 1 = n\\]\nMultiply by 2 to clear the fraction:\n\\[n^2 + 3n - 2 = 2n\\]\n\\[n^2 + n - 2 = 0\\]\nFactoring the quadratic equation:\n\\[(n + 2)(n - 1) = 0\\]\nThe solutions are $n = -2$ and $n = 1$. Both are integers.\n\n\\boxed{-2, 1}"
+            },
+            {
+              "idx": 31,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "11\\sqrt2",
+              "has_boxed": true,
+              "cand": "11\\sqrt{2}",
+              "tail": "xpression:**\n    Using the property $\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b}$:\n    $\\sqrt{242} = \\sqrt{11^2} \\times \\sqrt{2}$\n    $\\sqrt{242} = 11\\sqrt{2}$\n\nThus, the simplified form of $\\sqrt{242}$ is $11\\sqrt{2}$.\n\n\\boxed{11\\sqrt{2}}"
+            },
+            {
+              "idx": 43,
+              "gold": "70 \\sqrt{2}",
+              "has_boxed": false,
+              "cand": "(40, 50, 0)",
+              "tail": "$? No.\nLet's use the 3D distance again.\n$f(x, y) = \\sqrt{x^2 + 20^2} + \\sqrt{(40-x)^2 + (50-y)^2} + \\sqrt{y^2 + 30^2}$\nConsider the points in 3D:\n$A = (0, 0, 20)$\n$B = (x, y, 0)$\n$C = (40, y, 30)$\n$D = (40, 50, 0)$\nThis is not working. Let'"
+            },
+            {
+              "idx": 71,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "2516_8",
+              "has_boxed": true,
+              "cand": "2516",
+              "tail": "\n$= 1024 + 256 + 64 + 8 + 4 + 2 = 1358_{10}$\n\nOctal to Decimal:\n$2 \\cdot 8^3 + 5 \\cdot 8^2 + 1 \\cdot 8^1 + 6 \\cdot 8^0$\n$= 2 \\cdot 512 + 5 \\cdot 64 + 1 \\cdot 8 + 6 \\cdot 1$\n$= 1024 + 320 + 8 + 6 = 1358_{10}$\n\nThe values match.\n\n\\boxed{2516}"
+            },
+            {
+              "idx": 88,
+              "gold": "2",
+              "has_boxed": true,
+              "cand": "\\sqrt{3}",
+              "tail": "$f(x) = 0$ for all $x$. The range is $\\{0\\}$, which does not intersect every horizontal line.\n\n**Conclusion**\nFrom Case 1, we found $a \\leq \\sqrt{3}$. From Case 2, any $a < 0$ works. The largest value of $a$ is $\\sqrt{3}$.\n\n\\boxed{\\sqrt{3}}"
+            },
+            {
+              "idx": 94,
+              "gold": "80",
+              "has_boxed": true,
+              "cand": "130^\\circ",
+              "tail": "he other parts of the trisection, the sum $x+y$ would still be $50^\\circ$ because $3x+3y=150^\\circ$ implies $x+y=50^\\circ$ regardless of which specific trisection part is used, provided they are adjacent to the side $AD$.\n\n\\boxed{130^\\circ}"
+            },
+            {
+              "idx": 96,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "1 \\pm \\sqrt{19}",
+              "has_boxed": true,
+              "cand": "1+\\sqrt{19}, 1-\\sqrt{19}",
+              "tail": "ies x^2 - 2x - 18 = 0.\\]\nUsing the quadratic formula:\n\\[x = \\frac{2 \\pm \\sqrt{4 - 4(1)(-18)}}{2} = \\frac{2 \\pm \\sqrt{4 + 72}}{2} = \\frac{2 \\pm \\sqrt{76}}{2} = \\frac{2 \\pm 2\\sqrt{19}}{2} = 1 \\pm \\sqrt{19}.\\]\n\n\\boxed{1+\\sqrt{19}, 1-\\sqrt{19}}"
+            }
+          ],
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 699.4,
+          "tok_p50": 573,
+          "tok_p90": 1216,
+          "tok_max": 2048,
+          "trunc_rate": 0.04,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 68.4
+        },
+        "humaneval": {
+          "n": 164,
+          "correct": 161,
+          "acc": 0.9817,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 279.0,
+          "tok_p50": 235,
+          "tok_p90": 454,
+          "tok_max": 1985,
+          "trunc_rate": 0.0,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 28.3
+        },
+        "mbpp": {
+          "n": 257,
+          "correct": 230,
+          "acc": 0.8949,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 151.7,
+          "tok_p50": 80,
+          "tok_p90": 308,
+          "tok_max": 2048,
+          "trunc_rate": 0.0078,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 36.3
+        },
+        "lcb_v6": {
+          "n": 175,
+          "correct": 76,
+          "acc": 0.4343,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1284.6,
+          "tok_p50": 1499,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.4229,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 235.2
+        },
+        "ifeval": {
+          "n": 541,
+          "correct": 464,
+          "acc": 0.8577,
+          "inst_strict_acc": 0.9005,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 312.7,
+          "tok_p50": 225,
+          "tok_p90": 681,
+          "tok_max": 2048,
+          "trunc_rate": 0.0055,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 37.6
+        }
+      }
+    },
+    "ministral3_14b_2026": {
+      "model": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+      "forced_budget": 0,
+      "tasks": {
+        "gpqa": {
+          "n": 198,
+          "correct": 103,
+          "acc": 0.5202,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 875.1,
+          "tok_p50": 755,
+          "tok_p90": 1737,
+          "tok_max": 2048,
+          "trunc_rate": 0.0758,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 34.9
+        },
+        "math500": {
+          "n": 500,
+          "correct": 348,
+          "acc": 0.696,
+          "correct_fair": 348,
+          "acc_fair": 0.696,
+          "correct_mv": 385,
+          "acc_mv": 0.77,
+          "boxed_rate": 0.778,
+          "diag_samples": [
+            {
+              "idx": 7,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "90^\\circ",
+              "has_boxed": true,
+              "cand": "90",
+              "tail": "\\theta = \\cos^{-1}(0) = 90^\\circ\\).\n\n### Verification\nIt's always good to double-check. The dot product is indeed zero, confirming that the vectors are orthogonal.\n\n### Conclusion\nThe angle between the two lines is \\(90^\\circ\\).\n\n\\boxed{90}"
+            },
+            {
+              "idx": 9,
+              "gold": "4",
+              "has_boxed": false,
+              "cand": "Case 1: No Parentheses Inside the Product",
+              "tail": "\\(2 \\cdot (3 \\cdot 4) \\cdot (5 + 1) = 2 \\cdot 12 \\cdot 6 = 144\\)\n- \\((2 \\cdot (3 \\cdot 4 \\cdot 5) + 1) = 121\\) (same as Case A)\n\n#### Case F: Different Groupings\n- \\(((2 \\cdot 3) \\cdot 4) \\cdot (5 + 1) = 24 \\cdot 6 = 144\\)\n- \\((2 \\cdot (3 \\"
+            },
+            {
+              "idx": 11,
+              "gold": "\\frac{3}{56}",
+              "has_boxed": false,
+              "cand": "-1",
+              "tail": "1 \\]\n\nBut from the factored form:\n\\[ q(1) = C (1 - 2)(1 - 3)...(1 - 7)(1 - k) = C (-1)(-2)...(-6)(1 - k) = C (-1)^6 6! (1 - k) = C \\times 720 (1 - k) \\]\n\nThus:\n\\[ -1 = C \\times 720 (1 - k) \\]\n\nSimilarly, evaluate \\( q \\) at \\( x = -1 \\):\n\\["
+            },
+            {
+              "idx": 19,
+              "gold": "3",
+              "has_boxed": false,
+              "cand": "Attempting Factorization",
+              "tail": " = 3 \\) gives a triple root, which is a special case of all roots being real.\n\n### Alternative Approach: Using Calculus and Vieta's Formula\nPerhaps I can think about the function \\( f(x) = x^3 + a x^2 + a x + 1 \\).\n\nFor all roots to be real"
+            },
+            {
+              "idx": 21,
+              "gold": "13535",
+              "has_boxed": false,
+              "cand": "6768 - 1144\\sqrt{35}",
+              "tail": "t{35} \\times 12 = -576\\sqrt{35}\\)\n4. \\(48\\sqrt{35} \\times 2\\sqrt{35} = 96 \\times 35 = 3360\\)\n\nNow, combine them:\n\\[ y^6 = 3408 - 568\\sqrt{35} - 576\\sqrt{35} + 3360 = (3408 + 3360) - (568 + 576)\\sqrt{35} = 6768 - 1144\\sqrt{35} \\]\n\n### Step 1"
+            },
+            {
+              "idx": 23,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "x=5",
+              "has_boxed": true,
+              "cand": "5",
+              "tail": "5 \\). However, as seen in the verification step, only \\( x = 5 \\) satisfies the original equation.\n\n### Conclusion\n\nAfter solving and verifying, the only valid solution to the equation \\( x = \\sqrt{11 - 2x} + 4 \\) is \\( x = 5 \\).\n\n\\boxed{5}"
+            },
+            {
+              "idx": 25,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "1,-2",
+              "has_boxed": true,
+              "cand": "1",
+              "tail": " f(-2) = \\frac{1}{2}(-2)^2 + \\frac{3}{2}(-2) - 1 = \\frac{4}{2} - 3 - 1 = 2 - 3 - 1 = -2 \\]\nWhich matches \\( f(-2) = -2 \\).\n\n### Conclusion\nThe only integer solutions to \\( f(n) = n \\) are \\( n = 1 \\) and \\( n = -2 \\).\n\n\\boxed{-2}, \\boxed{1}"
+            },
+            {
+              "idx": 26,
+              "gold": "144",
+              "has_boxed": false,
+              "cand": "Case 1: Exactly Two of Them Are Adjacent",
+              "tail": "nted in all three pairs).\n\nBut, in the initial count, the case where all three are adjacent is included in all three pairs. So, we need to subtract the overcounted cases.\n\nBut, the initial count was 720, but the all three adjacent case is 1"
+            },
+            {
+              "idx": 31,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "11\\sqrt2",
+              "has_boxed": true,
+              "cand": "11 \\sqrt{2}",
+              "tail": ". Therefore, the simplification \u221a242 = 11\u221a2 is indeed the simplest form.\n\n### Conclusion\n\nAfter breaking down the problem and verifying my steps, I'm confident that the simplified form of \u221a242 is 11\u221a2.\n\n### Final Answer\n\n\\boxed{11 \\sqrt{2}}"
+            },
+            {
+              "idx": 36,
+              "gold": "3, 5, 7",
+              "has_boxed": true,
+              "cand": "7",
+              "tail": " roots. The first method was more straightforward, but the second method provided a good verification.\n\n### Final Answer\n\nThe roots of the equation \\((x - 3)^3 + (x - 7)^3 = (2x - 10)^3\\) are \\(\\boxed{3}\\), \\(\\boxed{5}\\), and \\(\\boxed{7}\\)."
+            },
+            {
+              "idx": 43,
+              "gold": "70 \\sqrt{2}",
+              "has_boxed": false,
+              "cand": "Case 1: \\(x = 0\\)",
+              "tail": "100} = 20 + \\sqrt{1800} + \\sqrt{2000} \\approx 20 + 42.43 + 44.72 = 107.15 \\]\n\nStill higher than \\(y = 20\\). It seems \\(y = 20\\) gives a minimum.\n\nBut, I need to check the derivative to be sure.\n\n#### Finding Critical Points\nLet's define \\(f"
+            },
+            {
+              "idx": 46,
+              "gold": "6",
+              "has_boxed": false,
+              "cand": "For \\( w_1 \\):",
+              "tail": "be integer. So, \\( \\frac{1}{2} \\) is not an integer.\n\nThus, \\( n = 3 \\) doesn't work because \\( k \\) must be integer.\n\nWhat about \\( n = 1 \\) or \\( n = 2 \\)? Clearly, they don't work because the angles don't match.\n\n### Verification\n\nI need"
+            }
+          ],
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1078.1,
+          "tok_p50": 1007,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.222,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 86.6
+        },
+        "humaneval": {
+          "n": 164,
+          "correct": 134,
+          "acc": 0.8171,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 137.1,
+          "tok_p50": 113,
+          "tok_p90": 207,
+          "tok_max": 2048,
+          "trunc_rate": 0.0061,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 26.4
+        }
+      }
+    }
+  }
+}

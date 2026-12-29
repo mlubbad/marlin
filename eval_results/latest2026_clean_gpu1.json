@@ -1,0 +1,387 @@
+{
+  "gpu": "NVIDIA H200 NVL",
+  "arms": {
+    "ministral3_3b_2026": {
+      "model": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+      "forced_budget": 0,
+      "tasks": {
+        "gpqa": {
+          "n": 198,
+          "correct": 69,
+          "acc": 0.3485,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 991.8,
+          "tok_p50": 748,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.1919,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 16.9
+        },
+        "math500": {
+          "n": 500,
+          "correct": 337,
+          "acc": 0.674,
+          "correct_fair": 339,
+          "acc_fair": 0.678,
+          "correct_mv": 372,
+          "acc_mv": 0.744,
+          "boxed_rate": 0.754,
+          "diag_samples": [
+            {
+              "idx": 1,
+              "gold": "p - q",
+              "has_boxed": false,
+              "cand": "q",
+              "tail": "e sum can be related to \\( p \\) and \\( q \\) in a different way. Let's consider the following identity:\n\nThe double sum \\( \\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j + k)^3} \\) can be seen as a convolution.\n\nI recall that for \\( s > 1 \\"
+            },
+            {
+              "idx": 7,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "90^\\circ",
+              "has_boxed": true,
+              "cand": "90",
+              "tail": " = \\left( \\frac{1}{6}, -1, -\\frac{1}{4} \\right)\\)\n\nAgain, the dot product is zero, confirming the angle is 90 degrees.\n\n### Final Answer\nAfter multiple approaches, it's clear that the angle between the two lines is \\(90^\\circ\\).\n\n\\boxed{90}"
+            },
+            {
+              "idx": 9,
+              "gold": "4",
+              "has_boxed": false,
+              "cand": "But, the original expression is \\(2 \\cdot 3 \\",
+              "tail": "\\(2 \\cdot 3 \\cdot (4 \\cdot (5 + 1))\\).\n\nBut, the original expression is \\(2 \\cdot 3 \\cdot 4 \\cdot 5 + 1\\).\n\n### Understanding the Example\nThe example is \\((2 \\cdot (3 \\cdot 4)) \\cdot (5 + 1)\\).\n\nBut, the original expression is \\(2 \\cdot 3 \\"
+            },
+            {
+              "idx": 11,
+              "gold": "\\frac{3}{56}",
+              "has_boxed": false,
+              "cand": "120 B",
+              "tail": "g \\( q(0) \\)\nLet's compute \\( q(0) \\):\n\\[ q(0) = (0^2 - 1) p(0) - 0 = -p(0) \\]\n\nBut \\( q(0) \\) is also:\n\\[ q(0) = (0-2)(0-3)...(0-7)(A \\cdot 0 + B) = (-1)^5 \\cdot 5! \\cdot B = -120 B \\]\n\nThus:\n\\[ -p(0) = -120 B \\implies p(0) = 120 B \\]\n\nBut"
+            },
+            {
+              "idx": 12,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "284",
+              "has_boxed": false,
+              "cand": "Factorize 284",
+              "tail": " 220.\n2. Now, find the sum of the proper divisors of the result from step 1 \u2192 220.\n\nBut the question is: \"What is the sum of the proper divisors of the sum of the proper divisors of 284?\"\n\nThis is a bit complex. It's better to break it down"
+            },
+            {
+              "idx": 15,
+              "gold": "6 - 5i",
+              "has_boxed": false,
+              "cand": "Real Part",
+              "tail": "x:\n   \\[ \\begin{pmatrix} \\cos \\theta & -\\sin \\theta \\\\ \\sin \\theta & \\cos \\theta \\end{pmatrix} \\begin{pmatrix} x - a \\\\ y - b \\end{pmatrix} \\]\n3. Translate back.\n\nFor \\( z = x + yi \\) and \\( c = a + bi \\), the rotation gives:\n\\[ w = (a + (x"
+            },
+            {
+              "idx": 17,
+              "gold": "\\pi",
+              "has_boxed": true,
+              "cand": "-\\pi",
+              "tail": "n the function provided is:**\n\n\\[\n\\boxed{-\\pi}\n\\]\n\n**To resolve this, let's consider the problem's intent:**\n\nThe problem provides the graph of \\( y = 2 \\sin(3x + \\pi) + 1 \\), which corresponds to \\( c = -\\pi \\). The smallest possible value"
+            },
+            {
+              "idx": 19,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "3",
+              "has_boxed": false,
+              "cand": "3",
+              "tail": "fty \\) to \\( +\\infty \\). Since it's strictly increasing, it crosses the x-axis only once. Thus, only one real root.\n\nTherefore, for \\( a < 3 \\), there's only one real root.\n\nFor \\( a = 3 \\), as shown, there are three real roots (all equal)."
+            },
+            {
+              "idx": 21,
+              "gold": "13535",
+              "has_boxed": false,
+              "cand": "Base Cases:",
+              "tail": "49} \\approx 394.6122449\\)\n\nNow multiply by \\(\\sqrt{5}\\):\n\\[ 394.6122449 \\times 2.2360679775 \\approx 394.6122449 \\times 2.236068\\]\n\nLet's break it down using distributive property:\n- \\(400 \\times 2.236068 = 894.4272\\)\n- \\(-5.3877551 \\times 2"
+            },
+            {
+              "idx": 23,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "x=5",
+              "has_boxed": true,
+              "cand": "5",
+              "tail": "leq \\frac{11}{2} \\]\n\nBoth \\( x = 5 \\) and \\( x = 1 \\) satisfy \\( x \\leq 5.5 \\), but as we saw, only \\( x = 5 \\) works in the original equation.\n\n### Conclusion\n\nAfter solving and verifying, the only valid solution is \\( x = 5 \\).\n\n\\boxed{5}"
+            },
+            {
+              "idx": 25,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "1,-2",
+              "has_boxed": true,
+              "cand": "1",
+              "tail": "1}{2}(-2)^2 + \\frac{3}{2}(-2) - 1 = \\frac{4}{2} - 3 - 1 = 2 - 3 - 1 = -2 \\]\nWhich matches \\( f(-2) = -2 \\).\n\n### Conclusion\nThe only integer values \\( n \\) that satisfy \\( f(n) = n \\) are \\( n = 1 \\) and \\( n = -2 \\).\n\n\\boxed{-2}, \\boxed{1}"
+            },
+            {
+              "idx": 26,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "144",
+              "has_boxed": false,
+              "cand": "### Cross-Checking with Linear",
+              "tail": "laced in three different gaps, so they are not adjacent.\n\n### Conclusion\nThe number of valid circular arrangements where no two of P, R, T are adjacent is 144.\n\nBut, I'm not sure if I've considered all cases.\n\n### Cross-Checking with Linear"
+            }
+          ],
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1145.0,
+          "tok_p50": 1070,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.264,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 41.0
+        },
+        "humaneval": {
+          "n": 164,
+          "correct": 123,
+          "acc": 0.75,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 105.4,
+          "tok_p50": 87,
+          "tok_p90": 196,
+          "tok_max": 383,
+          "trunc_rate": 0.0,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 9.6
+        },
+        "mbpp": {
+          "n": 257,
+          "correct": 179,
+          "acc": 0.6965,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 60.6,
+          "tok_p50": 37,
+          "tok_p90": 105,
+          "tok_max": 2048,
+          "trunc_rate": 0.0039,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 18.9
+        },
+        "lcb_v6": {
+          "n": 175,
+          "correct": 40,
+          "acc": 0.2286,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1204.9,
+          "tok_p50": 1048,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.4229,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 139.2
+        },
+        "ifeval": {
+          "n": 541,
+          "correct": 318,
+          "acc": 0.5878,
+          "inst_strict_acc": 0.6954,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 554.1,
+          "tok_p50": 355,
+          "tok_p90": 1400,
+          "tok_max": 2048,
+          "trunc_rate": 0.0499,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 19.9
+        }
+      }
+    },
+    "ministral3_8b_2026": {
+      "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+      "forced_budget": 0,
+      "tasks": {
+        "gpqa": {
+          "n": 198,
+          "correct": 80,
+          "acc": 0.404,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1068.1,
+          "tok_p50": 925,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.197,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 28.8
+        },
+        "math500": {
+          "n": 500,
+          "correct": 337,
+          "acc": 0.674,
+          "correct_fair": 341,
+          "acc_fair": 0.682,
+          "correct_mv": 379,
+          "acc_mv": 0.758,
+          "boxed_rate": 0.758,
+          "diag_samples": [
+            {
+              "idx": 7,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "90^\\circ",
+              "has_boxed": true,
+              "cand": "90",
+              "tail": "or, which is 12:\n\\[ \\frac{1}{12} - \\frac{4}{12} + \\frac{3}{12} = \\frac{1 - 4 + 3}{12} = 0 \\]\n\nAgain, the dot product is zero. So, the angle is indeed \\(90^\\circ\\).\n\n### Final Answer\nThe angle between the two lines is \\(\\boxed{90}\\) degrees."
+            },
+            {
+              "idx": 9,
+              "gold": "4",
+              "has_boxed": false,
+              "cand": "Case 1: No Parentheses (Default Evaluation)",
+              "tail": "rger expression. For example, we can have:\n- \\(2 \\cdot 3 \\cdot (4 \\cdot 5 + 1)\\)\n- \\(2 \\cdot (3 \\cdot 4 \\cdot 5 + 1)\\)\n- \\((2 \\cdot 3 \\cdot 4 + 1) \\cdot 5\\)\n- \\((2 \\cdot 3 + 1) \\cdot 4 \\cdot 5\\)\n- \\(2 \\cdot (3 \\cdot 4 + 1) \\cdot 5\\)\n- \\(2 \\"
+            },
+            {
+              "idx": 11,
+              "gold": "\\frac{3}{56}",
+              "has_boxed": false,
+              "cand": "\\frac{2}{3}",
+              "tail": "polynomial, but \\( p(x) \\) is. So, I need to find a polynomial that matches the values.\n\n### Step 15: Using Newton's Divided Differences\nLet's list the points:\n- \\( x_1 = 2, y_1 = \\frac{2}{4-1} = \\frac{2}{3} \\)\n- \\( x_2 = 3, y_2 = \\frac{3}{"
+            },
+            {
+              "idx": 14,
+              "gold": "\\sqrt{51}",
+              "has_boxed": true,
+              "cand": "10",
+              "tail": "e}}{\\text{Hypotenuse}} = \\frac{EF}{DE}\n   \\]\n\n   Given \\( \\sin D = 0.7 \\) and \\( EF = 7 \\):\n   \\[\n   0.7 = \\frac{7}{DE}\n   \\]\n\n3. **Solve for \\( DE \\):**\n   \\[\n   DE = \\frac{7}{0.7} = 10\n   \\]\n\n4. **Final Answer:**\n   \\[\n   \\boxed{10}\n   \\]"
+            },
+            {
+              "idx": 18,
+              "gold": "28",
+              "has_boxed": false,
+              "cand": "This suggests",
+              "tail": "symptote code, the angle x\u00b0 is near the midpoint of B and C, but on the top line.\n\nLooking at the exact position:\n- The angle x\u00b0 is labeled at (4.5,3), which is 2.5 units from B's x-coordinate (4,0) but on the top line (y=3).\n\nThis suggests"
+            },
+            {
+              "idx": 19,
+              "gold": "3",
+              "has_boxed": false,
+              "cand": "-1",
+              "tail": " 1 = 0 \\]\n\nThis can be written as:\n\\[ (x + 1)^3 = 0 \\]\n\nBut, expanding \\( (x + 1)^3 \\) gives \\( x^3 + 3x^2 + 3x + 1 \\), which matches. So, all three roots are \\( x = -1 \\) (triple root).\n\nBut, the problem says \"all roots are real,\" which is"
+            },
+            {
+              "idx": 21,
+              "gold": "13535",
+              "has_boxed": false,
+              "cand": "336",
+              "tail": "w, \\(1144 \\times 0.084 = 1144 \\times \\frac{84}{1000} = \\frac{1144 \\times 84}{1000}\\).\n\nLet's break \\(1144 \\times 84\\):\n\\[ 1000 \\times 84 = 84000 \\]\n\\[ 100 \\times 84 = 8400 \\]\n\\[ 40 \\times 84 = 3360 \\]\n\\[ 4 \\times 84 = 336 \\]\n\nTotal: \\(84000"
+            },
+            {
+              "idx": 23,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "x=5",
+              "has_boxed": true,
+              "cand": "5",
+              "tail": "5 \\). However, as seen in the verification step, only \\( x = 5 \\) satisfies the original equation.\n\n### Conclusion\n\nAfter solving and verifying, the only valid solution to the equation \\( x = \\sqrt{11 - 2x} + 4 \\) is \\( x = 5 \\).\n\n\\boxed{5}"
+            },
+            {
+              "idx": 25,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "1,-2",
+              "has_boxed": true,
+              "cand": "1",
+              "tail": " f(-2) = \\frac{1}{2}(-2)^2 + \\frac{3}{2}(-2) - 1 = \\frac{4}{2} - 3 - 1 = 2 - 3 - 1 = -2 \\]\nWhich matches \\( f(-2) = -2 \\).\n\n### Conclusion\nThe only integer solutions to \\( f(n) = n \\) are \\( n = 1 \\) and \\( n = -2 \\).\n\n\\boxed{-2}, \\boxed{1}"
+            },
+            {
+              "idx": 31,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "11\\sqrt2",
+              "has_boxed": true,
+              "cand": "11 \\sqrt{2}",
+              "tail": "mplified form of \u221a242 is obtained by recognizing that 242 can be expressed as 2 \u00d7 11\u00b2, leading to the simplified form 11\u221a2.\n\n### Final Answer\n\nAfter careful consideration and verification, the simplified form of \u221a242 is:\n\\boxed{11 \\sqrt{2}}"
+            },
+            {
+              "idx": 33,
+              "gold": "\\frac{243}{625}",
+              "has_boxed": false,
+              "cand": "\\frac{273375}{703125} = \\frac{273375 \\div 1225}{703125 \\div 1225} =",
+              "tail": "t(\\frac{3}{5}\\right)^7 = \\frac{125}{9} \\times \\frac{2187}{78125} = \\frac{125 \\times 2187}{9 \\times 78125}\n\\]\n\\[\n125 \\times 2187 = 273375\n\\]\n\\[\n9 \\times 78125 = 703125\n\\]\n\\[\n\\frac{273375}{703125} = \\frac{273375 \\div 1225}{703125 \\div 1225} ="
+            },
+            {
+              "idx": 36,
+              "note": "RECOVERED_BY_MATH_VERIFY_OR_FAIR",
+              "gold": "3, 5, 7",
+              "has_boxed": true,
+              "cand": "7",
+              "tail": " roots, confirming their validity. The roots of the equation \\((x - 3)^3 + (x - 7)^3 = (2x - 10)^3\\) are \\( x = 3, 5, 7 \\).\n\n### Final Answer\n\nAfter careful consideration and verification, the roots are:\n\\boxed{3}, \\boxed{5}, and \\boxed{7}."
+            }
+          ],
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1148.4,
+          "tok_p50": 1111,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.254,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 65.2
+        },
+        "humaneval": {
+          "n": 164,
+          "correct": 130,
+          "acc": 0.7927,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 152.1,
+          "tok_p50": 118,
+          "tok_p90": 227,
+          "tok_max": 2048,
+          "trunc_rate": 0.0061,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 19.4
+        },
+        "mbpp": {
+          "n": 257,
+          "correct": 197,
+          "acc": 0.7665,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 70.8,
+          "tok_p50": 40,
+          "tok_p90": 123,
+          "tok_max": 2048,
+          "trunc_rate": 0.0039,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 21.8
+        },
+        "lcb_v6": {
+          "n": 175,
+          "correct": 48,
+          "acc": 0.2743,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 1340.8,
+          "tok_p50": 1600,
+          "tok_p90": 2048,
+          "tok_max": 2048,
+          "trunc_rate": 0.4629,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 170.4
+        },
+        "ifeval": {
+          "n": 541,
+          "correct": 333,
+          "acc": 0.6155,
+          "inst_strict_acc": 0.7266,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 609.4,
+          "tok_p50": 401,
+          "tok_p90": 1703,
+          "tok_max": 2048,
+          "trunc_rate": 0.0739,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 35.6
+        }
+      }
+    },
+    "ministral3_14b_2026": {
+      "model": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+      "forced_budget": 0,
+      "tasks": {
+        "gpqa": {
+          "n": 198,
+          "correct": 103,
+          "acc": 0.5202,
+          "mean_vis_think_tokens": 0.0,
+          "mean_vis_ans_tokens": 874.4,
+          "tok_p50": 755,
+          "tok_p90": 1654,
+          "tok_max": 2048,
+          "trunc_rate": 0.0909,
+          "ghost_think_rate": 0.0,
+          "elapsed_sec": 34.6
+        }
+      }
+    }
+  }
+}

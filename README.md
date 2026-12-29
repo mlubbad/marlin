@@ -21,7 +21,7 @@
 
 **Marlin** (`marlin-kv`) is the official PyTorch library, evaluation suite, and open-weight model family for [Marlin: Recurrent KV Memory for Looped Language Models](https://arxiv.org/abs/2612.39723) by Konstantinos Sarantinos and Gregory Sarantinos (Simeron Technologies).
 
-* **Marlin-4B (2.6 GB, trained on Qwen3.5-4B):** 66.0% 6-exam average at 114.9 tok/s on Apple M4 Max, beating 11 open models from 3B to 24B (Mistral Small 3.2 24B, Phi-4 14B, Gemma 3 12B, Qwen3-8B, base Qwen3.5-4B, Llama 3.1 8B).
+* **Marlin-4B (2.6 GB, trained on Qwen3.5-4B, 256K context):** 66.0% 6-exam average at 114.9 tok/s on Apple M4 Max, leading all <= 4 GB models and beating Devstral Small 2 24B, Ministral 3 (3B, 8B, 14B), Gemma 4 E2B (5B total), Phi-4 14B, Qwen3-8B, and base Qwen3.5-4B.
 * **Marlin-4B-Dory (trained on NVIDIA Dory 2.0-4B, zero external teacher):** 100% pure self-distillation lifting fast `K=2` MATH-500 from 21.4% to 70.0% (+48.6 pp) and 6-exam avg from 51.8% to 61.1%.
 * **Marlin-9B (5.3 GB, trained on Qwen3.5-9B):** Drop-in `k=1` weights reaching 62.1% GPQA Diamond (+12.6 pp vs. base 9B), 90.8% HumanEval, and 93.2% GSM8K at 2.6x faster decode.
 * **Zero extra parameters and raw logs included:** Every table and chart traces directly to raw JSON files in `eval_results/`.
@@ -36,15 +36,15 @@
 
 ## Benchmarks
 
-All models ran inside the same zero-shot greedy evaluation setup (`temperature=0.0`, `max_tokens=2048` for baselines, `B=512` bounded slots for Marlin) across GPQA Diamond (`N=198`), MATH-500 (`N=500`), HumanEval (`N=164`), MBPP (`N=257`), IFEval (`N=541`), and LiveCodeBench v6 (`N=175`). Raw JSON outputs are committed under `eval_results/`. All charts use linear axes.
+All models ran inside the same zero-shot greedy No-Think evaluation setup (`temperature=0.0`, `max_tokens=2048`, `enable_thinking=False` for baselines, `B=512` bounded slots for Marlin, and native `mistral_common` chat formatting for Mistral 3 and Devstral 2) across GPQA Diamond (`N=198`), MATH-500 (`N=500`), HumanEval (`N=164`), MBPP (`N=257`), IFEval (`N=541`), and LiveCodeBench v6 (`N=175`). `Gemma 4 E2B` (9.4% boxed) and `Gemma 4 E4B` (4.2% boxed) use official `math_verify` on MATH-500 so omitted `\boxed{}` formatting is never penalized. Raw JSON outputs are committed under `eval_results/`. All charts use linear axes.
 
-### 1. `Marlin-4B` vs. Top Open Models (3B to 24B, Linear Scale)
+### 1. `Marlin-4B` vs. Latest 2025-2026 Open Models (3B to 24B, Linear Scale)
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/marlin_4b_pareto_speed_dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/marlin_4b_pareto_speed_light.png">
-    <img alt="Marlin-4B Speed vs. Accuracy Pareto Frontier Across 13 Open Models (3B to 24B, Linear Scale)" src="assets/marlin_4b_pareto_speed_light.png" width="98%">
+    <img alt="Marlin-4B Speed vs. Accuracy Pareto Frontier Across 13 Latest Sub-25B Open Models (Linear Scale)" src="assets/marlin_4b_pareto_speed_light.png" width="98%">
   </picture>
 </p>
 
@@ -60,22 +60,22 @@ All models ran inside the same zero-shot greedy evaluation setup (`temperature=0
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/benchmarks_dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/benchmarks_light.png">
-    <img alt="Marlin-4B vs. Gemma 3 12B and Qwen3.5-9B (Linear Scale)" src="assets/benchmarks_light.png" width="96%">
+    <img alt="Marlin-4B vs. Latest 2025-2026 Sub-25B Open Models Including Gemma 4 and Ministral 3 / Devstral 2 (Linear Scale)" src="assets/benchmarks_light.png" width="96%">
   </picture>
 </p>
 
-| Benchmark | Metric | Marlin-4B | Gemma 3 12B | Qwen3.5-9B (Stock) |
-| :--- | :--- | :---: | :---: | :---: |
-| GPQA Diamond | Pass@1 | **54.0** | 35.4 | 49.5 |
-| MATH-500 | Pass@1 | 71.8 | 77.4 | **78.4** |
-| HumanEval | Pass@1 | 86.6 | 84.2 | **88.4** |
-| MBPP | Pass@1 | 77.8 | 80.9 | **82.1** |
-| IFEval | Prompt Strict | 78.4 | 80.6 | **81.9** |
-| LiveCodeBench v6 | Pass@1 | 27.4 | 25.1 | **32.6** |
-| **6-Exam Average** | Mean (%) | 66.0 | 63.9 | **68.8** |
-| **4-Bit Size / Est. Decode (`100 GB/s`)** | GB / Seconds | **2.6 GB / 11.2 s** | 7.5 GB / 37.9 s | 5.3 GB / 40.8 s |
+| Benchmark | Metric | Marlin-4B | Gemma 4 12B | Gemma 4 E4B (8B) | Qwen3.5-9B | Devstral 2 24B | Ministral 3 14B | Gemma 4 E2B (5B) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| GPQA Diamond | Pass@1 | 54.0 | **63.6** | 44.4 | 49.5 | 52.5 | 52.5 | 33.3 |
+| MATH-500 | Pass@1 | 71.8 | **87.4** | 78.0 | 78.4 | 71.0 | 69.4 | 72.2 |
+| HumanEval | Pass@1 | 86.6 | **98.2** | 91.5 | 88.4 | 84.8 | 82.3 | 80.5 |
+| MBPP | Pass@1 | 77.8 | **89.5** | 83.3 | 82.1 | 79.0 | 76.6 | 77.8 |
+| IFEval | Prompt Strict | 78.4 | **85.8** | 83.0 | 81.9 | 73.9 | 68.2 | 77.5 |
+| LiveCodeBench v6 | Pass@1 | 27.4 | **43.4** | 34.9 | 32.6 | 29.7 | 27.4 | 29.1 |
+| **6-Exam Average** | Mean (%) | 66.0 | **78.0** | 69.2 | 68.8 | 65.1 | 62.7 | 61.7 |
+| **4-Bit Size / Est. Decode (`100 GB/s`)** | GB / Seconds | **2.6 GB / 11.2 s** | 7.5 GB / 45.8 s | 5.3 GB / 43.1 s | 5.3 GB / 40.8 s | 14.3 GB / 85.4 s | 8.7 GB / 58.2 s | 3.1 GB / 27.1 s |
 
-Stock `Qwen3.5-9B` (68.8%, 40.8 s) and `Qwen3-14B` (68.1%, 42.3 s) still lead `Marlin-4B` on overall 6-exam average at 3.6x to 3.8x slower decode and 5.1x longer visible replies. Our larger **`Marlin-9B`** (`k=1` standard weights, 5.3 GB, 15.5 s) reaches **62.1% GPQA Diamond**, **90.8% HumanEval**, **82.5% MBPP**, and **93.2% GSM8K**.
+`Marlin-4B` (2.6 GB, 11.2 s) remains the top model under 4 GB and beats all four newest Mistral sub-25B models (`Ministral 3 3B` 54.8%, `Ministral 3 8B` 58.8%, `Ministral 3 14B` 62.7%, `Devstral Small 2 24B` 65.1%) plus `Gemma 4 E2B` (61.7%, 5.1B total, 3.1 GB). Larger models scoring higher overall require 2x to 3x more memory and 3.6x to 4.1x slower decode: `Qwen3.5-9B` (68.8%, 5.3 GB, 40.8 s), `Gemma 4 E4B` (69.2%, 8.0B total, 5.3 GB, 43.1 s), and `Gemma 4 12B` (78.0%, 7.5 GB, 45.8 s). Under the matched 2,048-token `math_verify` grader, `Marlin-4B` scores 82.8% on MATH-500 (67.8% 6-exam average). Our larger **`Marlin-9B`** (`k=1` standard weights, 5.3 GB, 15.5 s) reaches **62.1% GPQA Diamond**, **90.8% HumanEval**, **82.5% MBPP**, and **93.2% GSM8K**.
 
 ### 2. `Marlin-4B-Dory` vs. Initial NVIDIA Dory 2.0-4B (Fast `K=2` Mode, Zero External Teacher)
 
