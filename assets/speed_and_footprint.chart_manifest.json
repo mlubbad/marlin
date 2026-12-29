@@ -1,9 +1,0 @@
-{
-  "provenance_sha256": "07ab4d60ce8516d1e4ba87095083163e33344263987f8926e3d3fd8fcafddfdd",
-  "stem": "speed_and_footprint",
-  "dpi": 220,
-  "files": {
-    "speed_and_footprint_light.png": "39eaac2bf00fe13838b372ce7d0deeecf2a3020c317fd8ca188ca83ef4de00c3",
-    "speed_and_footprint_dark.png": "13009153a06a4de9a9ede06ec220e324ca7ebe6b45140727c8604e330c200326"
-  }
-}

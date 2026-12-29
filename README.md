@@ -48,22 +48,6 @@ All models ran inside the same zero-shot greedy No-Think evaluation setup (`temp
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/speed_and_footprint_dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/speed_and_footprint_light.png">
-    <img alt="Marlin-4B Linear-Scale Speed, Footprint, Live M4 Max Latency, and Reply Length" src="assets/speed_and_footprint_light.png" width="98%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/benchmarks_dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/benchmarks_light.png">
-    <img alt="Marlin-4B vs. Latest 2025-2026 Sub-25B Open Models Including Gemma 4 and Ministral 3 / Devstral 2 (Linear Scale)" src="assets/benchmarks_light.png" width="96%">
-  </picture>
-</p>
-
 | Benchmark | Metric | Marlin-4B | Gemma 4 12B | Gemma 4 E4B (8B) | Qwen3.5-9B | Devstral 2 24B | Ministral 3 14B | Gemma 4 E2B (5B) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | GPQA Diamond | Pass@1 | 54.0 | **63.6** | 44.4 | 49.5 | 52.5 | 52.5 | 33.3 |
@@ -75,17 +59,17 @@ All models ran inside the same zero-shot greedy No-Think evaluation setup (`temp
 | **6-Exam Average** | Mean (%) | 66.0 | **78.0** | 69.2 | 68.8 | 65.1 | 62.7 | 61.7 |
 | **4-Bit Size / Est. Decode (`100 GB/s`)** | GB / Seconds | **2.6 GB / 11.2 s** | 7.5 GB / 45.8 s | 5.3 GB / 43.1 s | 5.3 GB / 40.8 s | 14.3 GB / 85.4 s | 8.7 GB / 58.2 s | 3.1 GB / 27.1 s |
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/benchmarks_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/benchmarks_light.png">
+    <img alt="Marlin-4B vs. Latest 2025-2026 Sub-25B Open Models Including Gemma 4 and Ministral 3 / Devstral 2 (Linear Scale)" src="assets/benchmarks_light.png" width="96%">
+  </picture>
+</p>
+
 `Marlin-4B` (2.6 GB, 11.2 s) remains the top model under 4 GB and beats all four newest Mistral sub-25B models (`Ministral 3 3B` 54.8%, `Ministral 3 8B` 58.8%, `Ministral 3 14B` 62.7%, `Devstral Small 2 24B` 65.1%) plus `Gemma 4 E2B` (61.7%, 5.1B total, 3.1 GB). Larger models scoring higher overall require 2x to 3x more memory and 3.6x to 4.1x slower decode: `Qwen3.5-9B` (68.8%, 5.3 GB, 40.8 s), `Gemma 4 E4B` (69.2%, 8.0B total, 5.3 GB, 43.1 s), and `Gemma 4 12B` (78.0%, 7.5 GB, 45.8 s). Under the matched 2,048-token `math_verify` grader, `Marlin-4B` scores 82.8% on MATH-500 (67.8% 6-exam average). Our larger **`Marlin-9B`** (`k=1` standard weights, 5.3 GB, 15.5 s) reaches **62.1% GPQA Diamond**, **90.8% HumanEval**, **82.5% MBPP**, and **93.2% GSM8K**.
 
 ### 2. `Marlin-4B-Dory` vs. Initial NVIDIA Dory 2.0-4B (Fast `K=2` Mode, Zero External Teacher)
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dory_benchmarks_dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/dory_benchmarks_light.png">
-    <img alt="Marlin-4B-Dory vs. Initial NVIDIA Dory 2.0-4B Across 7 Benchmarks (K=2, Linear Scale)" src="assets/dory_benchmarks_light.png" width="96%">
-  </picture>
-</p>
 
 <p align="center">
   <picture>

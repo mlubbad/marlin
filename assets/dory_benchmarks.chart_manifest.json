@@ -1,9 +1,0 @@
-{
-  "provenance_sha256": "07ab4d60ce8516d1e4ba87095083163e33344263987f8926e3d3fd8fcafddfdd",
-  "stem": "dory_benchmarks",
-  "dpi": 220,
-  "files": {
-    "dory_benchmarks_light.png": "f953ed8a1a9f3c293bbe60cb012991701df7f4174920a91642b2f8c754706346",
-    "dory_benchmarks_dark.png": "438dc1327d5badd562d6b87f5b94ecf50e686412e50ffbcb0ec8046ba03e7463"
-  }
-}
