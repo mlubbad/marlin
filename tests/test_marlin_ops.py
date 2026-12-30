@@ -199,6 +199,33 @@ class TestMarlinOps(unittest.TestCase):
         self.assertIsNotNone(span2)
         self.assertEqual(span2[1] - span2[0], 2)
 
+    def test_causal_mask_protect_self_with_query_len(self) -> None:
+        mask_2d = torch.ones((1, 4), dtype=torch.long)
+        bias = torch.tensor([[0.0, 0.0, -1e4, -1e4]])
+
+        # Full prefill keeps the diagonal free of key bias.
+        m_full = make_causal_4d_mask(mask_2d, dtype=torch.float32, extra_key_bias=bias)
+        self.assertEqual(m_full[0, 0, 3, 3].item(), 0.0)
+        self.assertLess(m_full[0, 0, 3, 2].item(), -1e3)
+
+        # Single-token decode: query row 0 is key position K - 1.
+        m_dec = make_causal_4d_mask(mask_2d, dtype=torch.float32, extra_key_bias=bias, query_len=1)
+        self.assertEqual(m_dec[0, 0, 0, 3].item(), 0.0)
+        self.assertLess(m_dec[0, 0, 0, 2].item(), -1e3)
+
+        # Chunked prefill: query i maps to key (K - Q) + i.
+        m_chunk = make_causal_4d_mask(mask_2d, dtype=torch.float32, extra_key_bias=bias, query_len=2)
+        self.assertEqual(m_chunk[0, 0, 0, 2].item(), 0.0)
+        self.assertEqual(m_chunk[0, 0, 1, 3].item(), 0.0)
+        self.assertLess(m_chunk[0, 0, 0, 3].item(), -1e6)
+        self.assertLess(m_chunk[0, 0, 1, 2].item(), -1e3)
+
+        # protect_self=False keeps the bias on the diagonal.
+        m_unprotected = make_causal_4d_mask(
+            mask_2d, dtype=torch.float32, extra_key_bias=bias, protect_self=False, query_len=1
+        )
+        self.assertLess(m_unprotected[0, 0, 0, 3].item(), -1e3)
+
     def test_causal_mask_chunked_and_multiloop_cache(self) -> None:
         mask_2d = torch.tensor([[1, 1, 1, 0]])
         m4d = make_causal_4d_mask(mask_2d, dtype=torch.float32)

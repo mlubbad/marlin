@@ -247,22 +247,23 @@ def make_causal_4d_mask(
 
     device = attention_mask_2d.device
     neg_val = -1e4 if dtype == torch.float16 else -1e9
+    q_pos = torch.arange(K - Q, K, device=device)
 
     mask = torch.zeros((B, 1, Q, K), device=device, dtype=dtype)
 
     if extra_key_bias is not None:
         bias = extra_key_bias.to(device=device, dtype=dtype).unsqueeze(1).unsqueeze(2)
-        if protect_self and Q == K:
-            eye = torch.eye(K, device=device, dtype=torch.bool).unsqueeze(0).unsqueeze(0)
-            mask = mask + bias.expand(B, 1, Q, K).masked_fill(eye, 0.0)
+        if protect_self:
+            diag = torch.zeros((Q, K), device=device, dtype=torch.bool)
+            diag[torch.arange(Q, device=device), q_pos] = True
+            mask = mask + bias.expand(B, 1, Q, K).masked_fill(diag, 0.0)
         else:
             mask = mask + bias
 
     if Q > 1:
         # Query index i corresponds to key position (K - Q) + i; mask keys j > (K - Q) + i.
-        q_pos = torch.arange(K - Q, K, device=device).unsqueeze(1)
         k_pos = torch.arange(K, device=device).unsqueeze(0)
-        future = (k_pos > q_pos).unsqueeze(0).unsqueeze(0)
+        future = (k_pos > q_pos.unsqueeze(1)).unsqueeze(0).unsqueeze(0)
         mask = mask.masked_fill(future, neg_val)
 
     pad_keys = (attention_mask_2d == 0).unsqueeze(1).unsqueeze(2)
