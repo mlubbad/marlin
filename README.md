@@ -130,7 +130,7 @@ llama-cli -hf SimeronAI/Marlin-4B:Q4_K_M \
 ```
 
 > [!NOTE]
-> Qwen3.5 GGUFs require `llama.cpp >= 1.2.0` (build `13368`+) for fused `ssm_beta_alpha` tensors. The flags stack Flash Attention (`-fa on`), 8-bit KV cache (`-ctk q8_0 -ctv q8_0`), Marlin's exact `B=512` thinking cap (`--reasoning-budget 512`), and zero-VRAM n-gram speculative drafting (`--spec-type ngram-simple`). You can also test `Marlin-4B` in your browser via the [Hugging Face Space](https://huggingface.co/spaces/SimeronAI/Marlin-4B-Demo), run it at 60 tok/s on a free T4 GPU in [Google Colab](https://colab.research.google.com/github/simeronAI/marlin/blob/main/examples/marlin_4b_colab.ipynb), or download `Marlin-4B-Q4_K_M.gguf` inside PocketPal AI (iOS/Android) and LM Studio.
+> Qwen3.5 GGUFs require `llama.cpp >= 1.2.0` (build `13368`+) for fused `ssm_beta_alpha` tensors. The flags stack Flash Attention (`-fa on`), 8-bit KV cache (`-ctk q8_0 -ctv q8_0`), Marlin's exact `B=512` thinking cap (`--reasoning-budget 512`), and zero-VRAM n-gram speculative drafting (`--spec-type ngram-simple`). You can also test `Marlin-4B` in your browser via the [Hugging Face Space](https://huggingface.co/spaces/SimeronAI/Marlin-4B-Demo), run it at 60 tok/s on a free T4 GPU in [Google Colab](https://colab.research.google.com/github/simeronAI/marlin/blob/main/examples/marlin_4b_colab.ipynb), or download `Marlin-4B-Q4_K_M.gguf` inside PocketPal AI (iOS/Android) and LM Studio (if LM Studio reports `llama-server` exited before becoming healthy, switch Speculative Decoding from `MTP` to `Off`).
 
 ### Install `marlin-kv` PyTorch primitives
 
